@@ -1,0 +1,186 @@
+/* =========================================================
+   1. SHARED COLOUR PALETTE
+   ========================================================= */
+
+:root {
+    --ink: #24374d;
+    --navy: #1c3046;
+    --muted: #52677d;
+    --blue: #336d9e;
+    --ochre: #b17b2e;
+    --ochre-dark: #79501c;
+    --teal: #3b827b;
+    --line: #dce5ed;
+    --subtle: #f3f6f9;
+    --white: #ffffff;
+}
+
+/* =========================================================
+   2. GENERAL RESET
+   ========================================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* =========================================================
+   3. BODY AND TYPOGRAPHY
+   ========================================================= */
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont,
+                 "Segoe UI", Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    background-color: var(--subtle);
+    color: var(--ink);
+}
+
+h1, h2, h3, h4 {
+    color: var(--navy);
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: clamp(43px, 6vw, 76px);
+    font-weight: 800;
+}
+
+h2 {
+    font-size: clamp(32px, 4vw, 50px);
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+h3 {
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+h4 {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+p {
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+/* =========================================================
+   4. HEADER
+   ========================================================= */
+
+header {
+    background-color: var(--navy);
+    padding: 60px 28px;
+}
+
+header h1 {
+    max-width: 1114px;
+    margin: 0 auto;
+    color: var(--white);
+}
+
+/* =========================================================
+   5. MAIN CONTENT AND CHAPTER LAYOUT
+   ========================================================= */
+
+main {
+    max-width: 1170px;
+    margin: 0 auto;
+    padding: 0 28px;
+}
+
+main > section {
+    padding: 80px 0;
+}
+
+/* =========================================================
+   6. VISUALISATION CARDS
+   ========================================================= */
+
+#chapter-02 article,
+#chapter-04 article {
+    background-color: var(--white);
+    border: 1px solid var(--line);
+    border-radius: 22px;
+    padding: 30px;
+    margin-bottom: 24px;
+}
+
+/* =========================================================
+   7. GENERAL FORM CONTROLS
+   ========================================================= */
+
+button,
+select {
+    font: inherit;
+    cursor: pointer;
+}
+
+/* Visible keyboard focus for accessibility */
+
+button:focus-visible,
+select:focus-visible,
+a:focus-visible {
+    outline: 3px solid #82531b;
+    outline-offset: 3px;
+}
+
+/* =========================================================
+   8. FOOTER
+   ========================================================= */
+
+footer {
+    background-color: var(--navy);
+    color: var(--white);
+    padding: 30px 28px;
+    text-align: center;
+}
+
+/* =========================================================
+   9. RESPONSIVE DESIGN
+   ========================================================= */
+
+/* Tablet and smaller desktop screens */
+
+@media (max-width: 1020px) {
+    main > section {
+        padding: 60px 0;
+    }
+
+    #chapter-02 article,
+    #chapter-04 article {
+        padding: 24px;
+    }
+}
+
+/* Mobile screens */
+
+@media (max-width: 540px) {
+    main {
+        padding: 0 16px;
+    }
+
+    header {
+        padding: 40px 16px;
+    }
+
+    main > section {
+        padding: 40px 0;
+    }
+
+    #chapter-02 article,
+    #chapter-04 article {
+        padding: 16px;
+    }
+
+    h3 {
+        font-size: 21px;
+    }
+}

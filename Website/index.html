@@ -3,11 +3,149 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>COS30045</title>
-</head>
-<body>
-    <h1>Design Book</h1>
 
-    <p>Task 1</p>
+    <title>Beyond the Crash</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./css/base.css">
+    <link rel="stylesheet" href="./css/visualisation.css">
+</head>
+
+<body>
+    <header>
+        <h1>Beyond the Crash</h1>
+    </header>
+
+    <main>
+        <!-- CHAPTER 02 -->
+        <section id="chapter-02">
+
+            <h2>Who Bears the Burden?</h2>
+
+            <!-- V02: Paired Horizontal Bars -->
+            <article id="v02">
+
+                <h3>Healthcare Burden Across Road Users</h3>
+
+                <!-- Year filter -->
+                <label for="v02_filter">Select period:</label>
+                <select id="v02_filter"></select>
+
+                <!-- Legend -->
+                <div id="v02_legend"></div>
+
+                <!-- Chart -->
+                <div id="v02_chart"
+                     class="responsive-svg-container"></div>
+
+                <!-- Interactive detail: aria-live="polite" allows screen readers 
+                to announce updated chart information without interruption. -->
+                <div id="v02_detail" aria-live="polite"></div>
+
+            </article>
+
+            <!-- V03: Aligned Bar Charts -->
+            <article id="v03">
+
+                <h3>Hospitalisations and Bed-day Burden by Age</h3>
+
+                <!-- Period filter buttons -->
+                <div id="v03_filters"></div>
+
+                <!-- Aligned charts -->
+                <div class="aligned-charts">
+
+                    <div class="chart-panel">
+                        <h4>Recorded Hospitalisations</h4>
+
+                        <div id="v03_count_chart"
+                             class="responsive-svg-container"></div>
+                    </div>
+
+                    <div class="chart-panel">
+                        <h4>Bed Days per Hospitalisation</h4>
+
+                        <div id="v03_ratio_chart"
+                             class="responsive-svg-container"></div>
+                    </div>
+
+                </div>
+
+                <!-- Interactive detail -->
+                <div id="v03_detail" aria-live="polite"></div>
+
+            </article>
+
+        </section>
+
+        <!-- CHAPTER 04 -->
+        <section id="chapter-04">
+
+            <h2>Different Communities, Different Experiences</h2>
+
+            <!-- V06: Indexed Line Chart -->
+            <article id="v06">
+
+                <h3>Different Starting Sizes, Comparable Changes</h3>
+
+                <!-- Legend -->
+                <div id="v06_legend"></div>
+
+                <!-- Chart -->
+                <div id="v06_chart"
+                     class="responsive-svg-container"></div>
+
+                <!-- Methodological note -->
+                <p id="v06_note" class="methodological-note">
+                    <strong>Methodological note:</strong>
+                    Index values show relative changes in recorded hospitalisations
+                    from each group's 2011 baseline, rather than population-adjusted
+                    injury rates. Changes in hospital admission criteria in Victoria
+                    (2012) and New South Wales (2017) limit comparisons across years.
+                    Differences in population composition and the recording of First
+                    Nations status may also influence the observed trends.
+                    <a href="https://www.bitre.gov.au/sites/default/files/documents/hospitalised-injury-data-dictionary-september-2023.pdf">
+                        BITRE Data Dictionary (2023, p. 4).
+                    </a>
+                </p>
+
+            </article>
+
+            <!-- V07: 100% Stacked Horizontal Bars -->
+            <article id="v07">
+
+                <h3>Where Hospitalised People Usually Live</h3>
+
+                <!-- Legend -->
+                <div id="v07_legend"></div>
+
+                <!-- Chart -->
+                <div id="v07_chart"
+                     class="responsive-svg-container"></div>
+
+                <!-- Interactive detail -->
+                <div id="v07_detail" aria-live="polite"></div>
+
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; Beyond the Crash | COS30045</p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="https://d3js.org/d3.v7.min.js"></script>
+    <script src="js/shared_constants.js"></script>
+    <script src="js/v02_paired_bar.js"></script>
+    <script src="js/v03_aligned_bar.js"></script>
+    <script src="js/v06_indexed_line.js"></script>
+    <script src="js/v07_stacked_bar.js"></script>
+    <script src="js/interactions_v02.js"></script>
+    <script src="js/interactions_v03.js"></script>
+    <script src="js/interactions_v06.js"></script>
+    <script src="js/interactions_v07.js"></script>
+    <script src="js/load_data.js"></script>
+
 </body>
 </html>

@@ -1,7 +1,6 @@
 /* =========================================================
    1. SHARED COLOURS
    ========================================================= */
-
 // Hospitalisation and bed-day measures
 const hospitalisationColor = "#336d9e";
 const bedDayColor = "#b17b2e";
@@ -25,7 +24,6 @@ const gridColor = "#dce5ed";
 /* =========================================================
    2. V02 - PAIRED HORIZONTAL BARS
    ========================================================= */
-
 // Chart dimensions
 const marginV02 = {
     top: 30,
@@ -62,7 +60,6 @@ const roadUserGroups = [
 /* =========================================================
    3. V03 - ALIGNED BAR CHARTS
    ========================================================= */
-
 // Chart dimensions
 const marginV03 = {
     top: 20,
@@ -103,7 +100,6 @@ const filtersV03 = [
 /* =========================================================
    4. V06 - INDEXED LINE CHART
    ========================================================= */
-
 // Chart dimensions
 const marginV06 = {
     top: 30,
@@ -127,7 +123,6 @@ const baselineIndex = 100;
 /* =========================================================
    5. V07 - 100% STACKED HORIZONTAL BARS
    ========================================================= */
-
 // Chart dimensions
 const marginV07 = {
     top: 30,

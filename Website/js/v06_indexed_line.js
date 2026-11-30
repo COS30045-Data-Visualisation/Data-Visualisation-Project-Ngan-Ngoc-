@@ -247,7 +247,10 @@ const drawV06 = (data) => {
             .attr("class", "value-label")
             .attr("x", xScaleV06(lastPoint.year) + 9)
             .attr("y", yScaleV06(lastPoint.index) + 4)
-            .style("fill", group.color)
+            .style("fill", group.key === "non_indigenous"
+                ? nonIndigenousTextColor
+                : firstNationsColor
+            )
             .text(lastPoint.index.toFixed(1));
     });
 

@@ -9,6 +9,7 @@ const bedDayTextColor = "#79501c";
 // Population groups - V06
 const firstNationsColor = "#377e78";
 const nonIndigenousColor = "#537fa8";
+const nonIndigenousTextColor = "#3c678f";
 
 // Remoteness categories - V07
 const majorCitiesColor = "#336d9e";
@@ -19,6 +20,27 @@ const remoteColor = "#b17b2e";
 const textColor = "#24374d";
 const backgroundColor = "#ffffff";
 const gridColor = "#dce5ed";
+
+/* =========================================================
+   V01 - TWO ALIGNED LINE CHARTS
+   ========================================================= */
+// Chart dimensions
+const marginV01 = {
+    top: 36,
+    right: 16,
+    bottom: 43,
+    left: 48
+};
+
+const widthV01 = 1000;
+const heightV01 = 270;
+
+// Shared time scale
+const xScaleV01 = d3.scaleLinear();
+
+// Separate numerical scales
+const yScaleCountV01 = d3.scaleLinear();
+const yScaleBedsV01 = d3.scaleLinear();
 
 
 /* =========================================================
@@ -95,6 +117,54 @@ const filtersV03 = [
     { id: "2020", label: "2020", isActive: false },
     { id: "2021", label: "2021", isActive: false }
 ];
+
+/* =========================================================
+   V04 - CHOROPLETH MAP AND RANKED BAR CHART
+   ========================================================= */
+// Match ABS state codes with CSV state abbreviations
+const stateCodesV04 = {
+    "1": "NSW",
+    "2": "VIC",
+    "3": "QLD",
+    "4": "SA",
+    "5": "WA",
+    "6": "TAS",
+    "7": "NT",
+    "8": "ACT"
+};
+
+// Full state and territory names
+const stateNamesV04 = {
+    NSW: "New South Wales",
+    VIC: "Victoria",
+    QLD: "Queensland",
+    SA: "South Australia",
+    WA: "Western Australia",
+    TAS: "Tasmania",
+    NT: "Northern Territory",
+    ACT: "Australian Capital Territory"
+};
+
+// Selected metrics and their colour schemes
+const metricsV04 = {
+    hospitalisations_excl_died: {
+        label: "Hospitalisations",
+        lightColor: "#e5eff7",
+        darkColor: hospitalisationColor
+    },
+
+    bed_days: {
+        label: "Bed days",
+        lightColor: "#fcf0dc",
+        darkColor: bedDayColor
+    }
+};
+
+// Colour for missing data
+const missingColorV04 = "#d5d9dd";
+
+// Number formatting
+const formatV04 = d3.format(",");
 
 
 /* =========================================================

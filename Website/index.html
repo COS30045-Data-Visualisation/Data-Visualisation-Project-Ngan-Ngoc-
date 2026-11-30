@@ -9,20 +9,70 @@
     <!-- CSS -->
     <link rel="stylesheet" href="./css/base.css">
     <link rel="stylesheet" href="./css/visualisation.css">
+    <link rel="stylesheet" href="./css/site-layout.css">
 </head>
 
 <body>
-    <header>
-        <h1>Beyond the Crash</h1>
-    </header>
+<a class="skip-link" href="#main">
+    Skip to main content
+</a>
 
-    <main>
+<header class="site-header" id="top">
+    <div class="nav-shell">
+        <a href="#top" class="brand">
+            BEYOND <strong>THE CRASH</strong>
+        </a>
+
+        <nav class="site-nav" aria-label="Chapter navigation">
+            <a href="#chapter-01">01 National</a>
+            <a href="#chapter-02">02 Road users & Age</a>
+            <a href="#chapter-03">03 Your State</a>
+            <a href="#chapter-04">04 Communities</a>
+        </nav>
+    </div>
+</header>
+
+<section class="hero" aria-labelledby="hero-title">
+    <div class="hero-inner">
+        <p class="hero-kicker">
+            COS30045 · AUSTRALIAN ROAD TRAUMA
+        </p>
+
+        <h1 id="hero-title">
+            The crash is only
+            <em>the beginning.</em>
+        </h1>
+
+        <p class="hero-sub">
+            Explore the human and healthcare burden
+            of road injuries in Australia, 2011–2021.
+        </p>
+
+        <a href="#chapter-01" class="hero-cta">
+            Explore the story
+        </a>
+    </div>
+</section>
+
+<main id="main">
+
 <!-- CHAPTER 01 -->
 <section id="chapter-01">
 
-    <h2>The Scale of Road Trauma</h2>
-
-    <p>How have road crash hospitalisations and hospital bed days in Australia changed from 2011 to 2021?</p>
+    
+<div class="chapter-heading">
+    <div class="chapter-index" aria-hidden="true">
+        01 <span>/ 04</span>
+    </div>
+    <div>
+        <p class="chapter-eyebrow">CHAPTER 01 · NATIONAL OVERVIEW</p>
+        <h2>The Scale of Road Trauma</h2>
+        <p class="chapter-description">
+            How have road-crash hospitalisations and hospital bed
+            days in Australia changed from 2011 to 2021?
+        </p>
+    </div>
+</div>
 
     <article id="v01">
 
@@ -134,10 +184,38 @@
         <!-- CHAPTER 02 -->
         <section id="chapter-02">
 
-            <h2>Who Bears the Burden?</h2>
+        <div class="chapter-heading">
+            <div class="chapter-index" aria-hidden="true">
+                02 <span>/ 04</span>
+            </div>
+            <div>
+                <p class="chapter-eyebrow">CHAPTER 02 · ROAD USERS & AGE</p>
+                <h2>Who Bears the Burden?</h2>
+                <p class="chapter-description">
+                    How is the healthcare burden distributed across road-user
+                    groups, and how does bed-day burden vary by age?
+                </p>
+            </div>
+        </div>
+
 
             <!-- V02: Paired Horizontal Bars -->
             <article id="v02">
+
+                <div class="chart-reading-guide">
+                    <span class="guide-label">HOW TO READ THIS CHART</span>
+
+                    <p>
+                        Each percentage represents a road-user group's
+                        share of its respective national total.
+                        Hospitalisations and bed days use different totals.
+                    </p>
+
+                    <p class="guide-note">
+                        Compare relative contributions, not absolute
+                        hospitalisation counts against bed-day counts.
+                    </p>
+                </div> 
 
                 <h3>Healthcare Burden Across Road Users</h3>
 
@@ -161,6 +239,26 @@
             <!-- V03: Aligned Bar Charts -->
             <article id="v03">
 
+
+                <div class="chart-reading-guide">
+                    <span class="guide-label">HOW TO READ THESE CHARTS</span>
+
+                    <p>
+                        Hospitalisation counts show the number of
+                        recorded cases in each age group.
+                    </p>
+
+                    <p>
+                        The bed-day ratio shows total hospital bed days
+                        divided by recorded hospitalisations.
+                    </p>
+
+                    <p class="guide-note">
+                        This helps compare bed-day burden relative to
+                        hospitalisation volume rather than total bed days alone.
+                    </p>
+                </div>
+
                 <h3>Hospitalisations and Bed-day Burden by Age</h3>
 
                 <!-- Period filter buttons -->
@@ -177,7 +275,7 @@
                     </div>
 
                     <div class="chart-panel">
-                        <h4>Bed Days per Hospitalisation</h4>
+                        <h4>Bed-day Ratio per Recorded Hospitalisation</h4>
 
                         <div id="v03_ratio_chart"
                              class="responsive-svg-container"></div>
@@ -205,9 +303,21 @@
 <!-- CHAPTER 03 -->
 <section id="chapter-03">
 
-    <h2>A Closer Look at Your State</h2>
+    
+<div class="chapter-heading">
+    <div class="chapter-index" aria-hidden="true">
+        03 <span>/ 04</span>
+    </div>
+    <div>
+        <p class="chapter-eyebrow">CHAPTER 03 · STATES & TERRITORIES</p>
+        <h2>A Closer Look at Your State</h2>
+        <p class="chapter-description">
+            How do recorded hospitalisations and hospital bed days
+            differ across Australian states and territories?
+        </p>
+    </div>
+</div>
 
-    <p>Compare states and territories, then explore the recorded healthcare burden in your selected state.</p>
 
     <!-- V04: Choropleth Map and Ranked Horizontal Bars -->
     <article id="v04">
@@ -307,7 +417,21 @@
         <!-- CHAPTER 04 -->
         <section id="chapter-04">
 
-            <h2>Different Communities, Different Experiences</h2>
+
+            <div class="chapter-heading">
+                <div class="chapter-index" aria-hidden="true">
+                    04 <span>/ 04</span>
+                </div>
+                <div>
+                    <p class="chapter-eyebrow">CHAPTER 04 · DIFFERENT COMMUNITIES</p>
+                    <h2>Different Communities, Different Experiences</h2>
+                    <p class="chapter-description">
+                        Explore changes in recorded hospitalisations
+                        and differences in residential remoteness composition.
+                    </p>
+                </div>
+            </div>
+
 
             <!-- V06: Indexed Line Chart -->
             <article id="v06">

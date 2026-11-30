@@ -1,4 +1,39 @@
 /* =========================================================
+   V01 - NATIONAL HOSPITALISATION DATA
+   ========================================================= */
+d3.csv("data/V01_national.csv", d => ({
+    year: +d.year,
+    total_hospitalisations: +d.total_hospitalisations,
+    total_bed_days: +d.total_bed_days
+}))
+.then(data => {
+
+    console.log("V01 - Number of rows:", data.length);
+    console.table(data);
+
+    // Draw both line charts
+    drawV01(data);
+
+    // Enable the shared year slider
+    handleV01Interactions(data);
+
+    // Redraw the charts when the window is resized
+    let resizeTimer;
+
+    window.addEventListener("resize", () => {
+
+        clearTimeout(resizeTimer);
+        resizeTimer = setTimeout(() => {
+            drawV01(data);
+
+        }, 150);
+    });
+})
+.catch(error => {
+    console.error("Error loading V01 CSV:", error);
+});
+
+/* =========================================================
    V02 - ROAD USER DATA
    ========================================================= */
 d3.csv("data/V02_road_user.csv", d => ({
@@ -103,6 +138,46 @@ d3.csv("data/V06_hospitalisation_trend.csv", d => ({
         }, 150);
     });
 })
+
+/* =========================================================
+   V04 - STATE AND TERRITORY DATA
+   ========================================================= */
+Promise.all([
+    d3.csv("data/V04_state.csv", d => ({
+
+        year: +d.year,
+        state: d.state.trim().toUpperCase(),
+        hospitalisations_excl_died:
+            d.hospitalisations_excl_died.trim() === ""
+                ? null
+                : +d.hospitalisations_excl_died,
+
+        bed_days:
+            d.bed_days.trim() === ""
+                ? null
+                : +d.bed_days
+    })),
+    d3.json("data/australia_states.geojson")
+])
+
+.then(([data, geoData]) => {
+    console.log("V04 - Number of rows:", data.length);
+    console.table(data);
+    console.log(
+        "V04 - Geographic features:",
+        geoData.features.length
+    );
+
+    const preparedMap = prepareV04Map(geoData);
+    handleV04Interactions(data, preparedMap);
+})
+
+.catch(error => {
+
+    console.error("Error loading V04:", error);
+    d3.select("#v04_detail")
+        .text("Unable to load state comparison data.");
+});
 
 /* =========================================================
    V07 - REMOTENESS DATA

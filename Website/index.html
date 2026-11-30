@@ -17,6 +17,120 @@
     </header>
 
     <main>
+<!-- CHAPTER 01 -->
+<section id="chapter-01">
+
+    <h2>The Scale of Road Trauma</h2>
+
+    <p>How have road crash hospitalisations and hospital bed days in Australia changed from 2011 to 2021?</p>
+
+    <article id="v01">
+
+        <!-- National summary cards -->
+        <div class="v01-metrics">
+
+            <div class="v01-metric">
+                <span>Recorded hospitalisations · 2011–2021</span>
+                <strong id="v01_total_hosp">—</strong>
+                <small>National BITRE dataset</small>
+            </div>
+
+            <div class="v01-metric">
+                <span>Hospital bed days · 2011–2021</span>
+                <strong id="v01_total_beds">—</strong>
+                <small>Hospital care associated with road injuries</small>
+            </div>
+
+        </div>
+
+        <!-- Shared year control -->
+        <div class="v01-control">
+
+            <div class="v01-control-header">
+                <div>
+                    <label for="v01_year">Explore a year</label>
+                    <p id="v01_year_guide">Move the slider to inspect the same year in both charts.</p>
+                </div>
+                <span id="v01_selected_year">2021</span>
+            </div>
+
+            <!-- Year slider -->
+            <input type="range"
+                   id="v01_year"
+                   min="2011"
+                   max="2021"
+                   step="1"
+                   value="2021"
+                   aria-describedby="v01_year_guide">
+
+            <div class="v01-range-labels">
+                <span>2011</span>
+                <span>2016</span>
+                <span>2021</span>
+            </div>
+
+            <!-- Selected year information -->
+            <div class="v01-selected-metrics"
+                 aria-live="polite"
+                 aria-atomic="true">
+
+                <div>
+                    <span>Hospitalisations in <b class="v01-year-label">2021</b></span>
+                    <strong id="v01_selected_hosp">—</strong>
+                </div>
+
+                <div>
+                    <span>Bed days in <b class="v01-year-label">2021</b></span>
+                    <strong id="v01_selected_beds">—</strong>
+                </div>
+            </div>
+        </div>
+
+        <!-- V01: Aligned line charts -->
+        <h3>Two Measures, One National Picture</h3>
+
+        <div class="v01-panels">
+
+            <!-- Hospitalisations panel -->
+            <div class="chart-panel">
+                <div class="v01-chart-header">
+                    <h4>Annual Road Crash Hospitalisations</h4>
+
+                    <span class="v01-metric-chip hospitalisation-chip">
+                        <span class="v01-legend-dot" aria-hidden="true"></span>
+                        Hospitalisations
+                    </span>
+                </div>
+
+                <div id="v01_hosp_chart"
+                     class="responsive-svg-container"></div>
+
+                <p id="v01_hosp_note" class="v01-note">
+                    <strong>Methodological note:</strong> Changes in hospital admission criteria in <strong>Victoria (2012)</strong> and <strong>New South Wales (2017)</strong> limit comparisons across these years.
+                </p>
+            </div>
+
+            <!-- Bed days panel -->
+            <div class="chart-panel">
+                <div class="v01-chart-header">
+                    <h4>Annual Hospital Bed Days</h4>
+                    <span class="v01-metric-chip bed-day-chip">
+                        <span class="v01-legend-dot" aria-hidden="true"></span>
+                        Bed days
+                    </span>
+                </div>
+
+                <div id="v01_beds_chart"
+                     class="responsive-svg-container"></div>
+
+                <p id="v01_beds_note" class="v01-note"><strong>Methodological note:</strong> Changes to rehabilitation coding in <strong>July 2015</strong> affected bed-day counting. 
+                Bed days are not a direct measure of injury severity.</p>
+
+            </div>
+        </div>
+    </article>
+</section>
+        
         <!-- CHAPTER 02 -->
         <section id="chapter-02">
 
@@ -74,9 +188,121 @@
                 <!-- Interactive detail -->
                 <div id="v03_detail" aria-live="polite"></div>
 
+                <p class="methodological-note">
+                    <strong>Methodological note:</strong>
+                    The period begins in 2018, the first full calendar
+                    year after the 2017 changes to hospital admission
+                    criteria in New South Wales. Bed days per
+                    hospitalisation is an aggregate measure of
+                    hospital care burden, rather than an individual
+                    patient's length of stay.
+                </p>
+
             </article>
 
         </section>
+
+<!-- CHAPTER 03 -->
+<section id="chapter-03">
+
+    <h2>A Closer Look at Your State</h2>
+
+    <p>Compare states and territories, then explore the recorded healthcare burden in your selected state.</p>
+
+    <!-- V04: Choropleth Map and Ranked Horizontal Bars -->
+    <article id="v04">
+
+        <h3>Compare States and Territories</h3>
+
+        <!-- Shared year control -->
+        <div class="v04-year-control">
+            <div class="v04-year-header">
+                <div>
+                    <label for="v04_year">Explore a year</label>
+                    <p id="v04_year_note"> Move the slider to update both charts.</p>
+                </div>
+
+                <output id="v04_selected_year" for="v04_year">2021</output>
+            </div>
+
+            <input type="range"
+                id="v04_year"
+                min="2011"
+                max="2021"
+                step="1"
+                value="2021"
+                aria-describedby="v04_year_note">
+
+            <div class="v04-range-labels">
+                <span id="v04_year_start">2011</span>
+                <span id="v04_year_mid">2016</span>
+                <span id="v04_year_end">2021</span>
+            </div>
+        </div>
+
+        <!-- Map and ranked bar chart -->
+        <div class="v04-layout">
+
+            <!-- Left panel -->
+            <div class="chart-panel">
+
+                <h4>Find Your State</h4>
+                <p class="v04-guide">Darker colours represent higher recorded totals.</p>
+
+                <div id="v04_map"
+                     class="responsive-svg-container"></div>
+
+                <!-- Colour scale legend -->
+                <div id="v04_legend">
+
+                    <p id="v04_legend_title"></p>
+                    <div id="v04_colour_scale"></div>
+                    <div class="v04-legend-labels">
+                        <span id="v04_legend_min"></span>
+                        <span id="v04_legend_mid"></span>
+                        <span id="v04_legend_max"></span>
+                    </div>
+                </div>
+                <p class="v04-guide">ACT is also represented by a location marker for easier selection.</p>
+            </div>
+
+            <!-- Right panel -->
+            <div class="chart-panel">
+
+                <h4 id="v04_rank_title">Hospitalisations by State</h4>
+
+                <p class="v04-guide">Select a bar or a state on the map.</p>
+                <!-- Shared metric control -->
+                <div id="v04_metric_filters" role="group" aria-label="Select comparison measure">
+                    <button type="button" data-metric="hospitalisations_excl_died" class="active" aria-pressed="true">Hospitalisations</button>
+                    <button type="button" data-metric="bed_days" aria-pressed="false">Bed days</button>
+                </div>
+
+                <div id="v04_ranking" class="responsive-svg-container"></div>
+            </div>
+        </div>
+
+        <!-- Selected state information -->
+        <div id="v04_detail" aria-live="polite"></div>
+
+        <!-- Methodological note -->
+        <p class="methodological-note">
+            <strong>Methodological note:</strong>
+            Counts are not population-adjusted injury rates.
+            Higher recorded totals do not necessarily indicate
+            higher individual injury risk. Changes in hospital
+            admission criteria in Victoria (2012) and New South
+            Wales (2017) limit comparisons across years.
+        </p>
+
+        <p class="v04-guide">
+            Map boundaries:
+            <a href="https://geo.abs.gov.au/arcgis/rest/services/ASGS2021/STE/FeatureServer/1">
+                Australian Bureau of Statistics, ASGS 2021
+            </a>.
+        </p>
+    </article>
+</section>
 
         <!-- CHAPTER 04 -->
         <section id="chapter-04">
@@ -119,9 +345,21 @@
                 <!-- Legend -->
                 <div id="v07_legend"></div>
 
+                <!-- Reading guide -->
+                <p class="chart-guide">Segments are ordered from left to right: Major Cities, Regional and Remote.</p>
+
                 <!-- Chart -->
                 <div id="v07_chart"
                      class="responsive-svg-container"></div>
+                
+                <p class="methodological-note">
+                    <strong>Note:</strong>
+                    Data cover 2011–2021. Residential remoteness
+                    refers to a patient's usual place of residence,
+                    not the location of the road crash.
+                    Percentages are calculated using hospitalisations
+                    with classified remoteness information.
+                </p>
 
             </article>
         </section>
@@ -134,12 +372,17 @@
     <!-- JavaScript -->
     <script src="https://d3js.org/d3.v7.min.js"></script>
     <script src="js/shared_constants.js"></script>
+    <script src="js/v01_aligned_line.js"></script>
     <script src="js/v02_paired_bar.js"></script>
     <script src="js/v03_aligned_bar.js"></script>
+    <script src="js/v04_choropleth_map.js"></script>
+    <script src="js/v04_ranked_bar.js"></script>
     <script src="js/v06_indexed_line.js"></script>
     <script src="js/v07_stacked_bar.js"></script>
+    <script src="js/interactions_v01.js"></script>
     <script src="js/interactions_v02.js"></script>
     <script src="js/interactions_v03.js"></script>
+    <script src="js/interactions_v04.js"></script>
     <script src="js/interactions_v06.js"></script>
     <script src="js/interactions_v07.js"></script>
     <script src="js/load_data.js"></script>

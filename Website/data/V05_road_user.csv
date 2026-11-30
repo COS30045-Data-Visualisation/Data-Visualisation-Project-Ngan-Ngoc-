@@ -1,9 +1,697 @@
-"year","state","road_user","hospitalisations_excl_died","bed_days"
-2021,"Vic","Car driver, passenger or unknown position",5402,24726
-2021,"Vic","Pedal cyclist",2695,7881
-2021,"Vic","Motorcyclist",1967,11727
-2021,"Vic","Pedestrian",682,7322
-2021,"Vic","Heavy transport driver, passenger or unknown position",136,1206
-2021,"Vic","Other or unknown",135,938
-2021,"Vic","Pick-up truck or van occupant",76,612
-2021,"Vic","Bus occupant",37,287
+"year","state","road_user","hospitalisations_sum","bed_days_sum","period_count","unique_period_count","hospitalisations_missing","bed_days_missing","hospitalisations_excl_died","bed_days"
+2011,"ACT","Bus occupant",,,2,2,2,2,,
+2011,"ACT","Car driver, passenger or unknown position",198,923,2,2,0,0,198,923
+2011,"ACT","Heavy transport driver, passenger or unknown position",,,2,2,2,2,,
+2011,"ACT","Motorcyclist",144,649,2,2,0,0,144,649
+2011,"ACT","Other or unknown",,,2,2,2,2,,
+2011,"ACT","Pedal cyclist",149,429,2,2,0,0,149,429
+2011,"ACT","Pedestrian",30,459,2,2,0,0,30,459
+2011,"ACT","Pick-up truck or van occupant",,,1,1,1,1,,
+2011,"NSW","Bus occupant",90,370,2,2,0,0,90,370
+2011,"NSW","Car driver, passenger or unknown position",5285,23686,2,2,0,0,5285,23686
+2011,"NSW","Heavy transport driver, passenger or unknown position",161,736,2,2,0,0,161,736
+2011,"NSW","Motorcyclist",2393,11863,2,2,0,0,2393,11863
+2011,"NSW","Other or unknown",172,955,2,2,0,0,172,955
+2011,"NSW","Pedal cyclist",1487,4222,2,2,0,0,1487,4222
+2011,"NSW","Pedestrian",967,8340,2,2,0,0,967,8340
+2011,"NSW","Pick-up truck or van occupant",63,172,2,2,0,0,63,172
+2011,"NT","Bus occupant",,,1,1,1,1,,
+2011,"NT","Car driver, passenger or unknown position",209,1515,2,2,0,0,209,1515
+2011,"NT","Motorcyclist",106,708,2,2,0,0,106,708
+2011,"NT","Other or unknown",24,103,2,2,0,0,24,103
+2011,"NT","Pedal cyclist",62,189,2,2,0,0,62,189
+2011,"NT","Pedestrian",44,453,2,2,0,0,44,453
+2011,"NT","Pick-up truck or van occupant",7,21,2,2,1,1,,
+2011,"Qld","Bus occupant",29,77,2,2,0,0,29,77
+2011,"Qld","Car driver, passenger or unknown position",2768,12970,2,2,0,0,2768,12970
+2011,"Qld","Heavy transport driver, passenger or unknown position",162,776,2,2,0,0,162,776
+2011,"Qld","Motorcyclist",1781,8354,2,2,0,0,1781,8354
+2011,"Qld","Other or unknown",143,597,2,2,0,0,143,597
+2011,"Qld","Pedal cyclist",955,2841,2,2,0,0,955,2841
+2011,"Qld","Pedestrian",443,2683,2,2,0,0,443,2683
+2011,"Qld","Pick-up truck or van occupant",41,235,2,2,0,0,41,235
+2011,"SA","Bus occupant",14,72,2,2,1,1,,
+2011,"SA","Car driver, passenger or unknown position",1255,5975,2,2,0,0,1255,5975
+2011,"SA","Heavy transport driver, passenger or unknown position",28,85,2,2,0,0,28,85
+2011,"SA","Motorcyclist",460,2798,2,2,0,0,460,2798
+2011,"SA","Other or unknown",,,2,2,2,2,,
+2011,"SA","Pedal cyclist",379,1319,2,2,0,0,379,1319
+2011,"SA","Pedestrian",176,1632,2,2,0,0,176,1632
+2011,"SA","Pick-up truck or van occupant",11,35,2,2,1,1,,
+2011,"Tas","Bus occupant",,,1,1,1,1,,
+2011,"Tas","Car driver, passenger or unknown position",225,1575,2,2,0,0,225,1575
+2011,"Tas","Heavy transport driver, passenger or unknown position",,,2,2,2,2,,
+2011,"Tas","Motorcyclist",129,855,2,2,0,0,129,855
+2011,"Tas","Other or unknown",,,2,2,2,2,,
+2011,"Tas","Pedal cyclist",73,174,2,2,0,0,73,174
+2011,"Tas","Pedestrian",45,347,2,2,0,0,45,347
+2011,"Tas","Pick-up truck or van occupant",,,1,1,1,1,,
+2011,"Vic","Bus occupant",39,62,2,2,0,0,39,62
+2011,"Vic","Car driver, passenger or unknown position",4861,17151,2,2,0,0,4861,17151
+2011,"Vic","Heavy transport driver, passenger or unknown position",156,632,2,2,0,0,156,632
+2011,"Vic","Motorcyclist",1622,6525,2,2,0,0,1622,6525
+2011,"Vic","Other or unknown",151,498,2,2,0,0,151,498
+2011,"Vic","Pedal cyclist",1687,4174,2,2,0,0,1687,4174
+2011,"Vic","Pedestrian",739,4677,2,2,0,0,739,4677
+2011,"Vic","Pick-up truck or van occupant",71,205,2,2,0,0,71,205
+2011,"WA","Bus occupant",26,72,2,2,0,0,26,72
+2011,"WA","Car driver, passenger or unknown position",1616,8277,2,2,0,0,1616,8277
+2011,"WA","Heavy transport driver, passenger or unknown position",45,255,2,2,0,0,45,255
+2011,"WA","Motorcyclist",867,5545,2,2,0,0,867,5545
+2011,"WA","Other or unknown",70,285,2,2,0,0,70,285
+2011,"WA","Pedal cyclist",530,1685,2,2,0,0,530,1685
+2011,"WA","Pedestrian",261,1910,2,2,0,0,261,1910
+2011,"WA","Pick-up truck or van occupant",27,456,2,2,0,0,27,456
+2012,"ACT","Bus occupant",,,2,2,2,2,,
+2012,"ACT","Car driver, passenger or unknown position",237,991,2,2,0,0,237,991
+2012,"ACT","Heavy transport driver, passenger or unknown position",,,2,2,2,2,,
+2012,"ACT","Motorcyclist",144,523,2,2,0,0,144,523
+2012,"ACT","Other or unknown",11,22,2,2,1,1,,
+2012,"ACT","Pedal cyclist",173,527,2,2,0,0,173,527
+2012,"ACT","Pedestrian",27,162,2,2,0,0,27,162
+2012,"NSW","Bus occupant",91,423,2,2,0,0,91,423
+2012,"NSW","Car driver, passenger or unknown position",5423,22444,2,2,0,0,5423,22444
+2012,"NSW","Heavy transport driver, passenger or unknown position",142,681,2,2,0,0,142,681
+2012,"NSW","Motorcyclist",2626,12860,2,2,0,0,2626,12860
+2012,"NSW","Other or unknown",133,662,2,2,0,0,133,662
+2012,"NSW","Pedal cyclist",1667,4631,2,2,0,0,1667,4631
+2012,"NSW","Pedestrian",955,7785,2,2,0,0,955,7785
+2012,"NSW","Pick-up truck or van occupant",84,472,2,2,0,0,84,472
+2012,"NT","Bus occupant",,,2,2,2,2,,
+2012,"NT","Car driver, passenger or unknown position",247,1358,2,2,0,0,247,1358
+2012,"NT","Heavy transport driver, passenger or unknown position",7,18,2,2,1,1,,
+2012,"NT","Motorcyclist",118,660,2,2,0,0,118,660
+2012,"NT","Other or unknown",13,89,2,2,0,0,13,89
+2012,"NT","Pedal cyclist",45,184,2,2,0,0,45,184
+2012,"NT","Pedestrian",51,579,2,2,0,0,51,579
+2012,"NT","Pick-up truck or van occupant",,,2,2,2,2,,
+2012,"Qld","Bus occupant",33,100,2,2,0,0,33,100
+2012,"Qld","Car driver, passenger or unknown position",3199,14240,2,2,0,0,3199,14240
+2012,"Qld","Heavy transport driver, passenger or unknown position",146,662,2,2,0,0,146,662
+2012,"Qld","Motorcyclist",1776,8547,2,2,0,0,1776,8547
+2012,"Qld","Other or unknown",138,740,2,2,0,0,138,740
+2012,"Qld","Pedal cyclist",1054,3053,2,2,0,0,1054,3053
+2012,"Qld","Pedestrian",416,2850,2,2,0,0,416,2850
+2012,"Qld","Pick-up truck or van occupant",51,222,2,2,0,0,51,222
+2012,"SA","Bus occupant",8,27,2,2,1,1,,
+2012,"SA","Car driver, passenger or unknown position",1133,6579,2,2,0,0,1133,6579
+2012,"SA","Heavy transport driver, passenger or unknown position",31,90,2,2,0,0,31,90
+2012,"SA","Motorcyclist",451,2479,2,2,0,0,451,2479
+2012,"SA","Other or unknown",61,178,2,2,0,0,61,178
+2012,"SA","Pedal cyclist",401,1471,2,2,0,0,401,1471
+2012,"SA","Pedestrian",196,1515,2,2,0,0,196,1515
+2012,"SA","Pick-up truck or van occupant",10,10,2,2,1,1,,
+2012,"Tas","Bus occupant",,,1,1,1,1,,
+2012,"Tas","Car driver, passenger or unknown position",245,1520,2,2,0,0,245,1520
+2012,"Tas","Heavy transport driver, passenger or unknown position",,,2,2,2,2,,
+2012,"Tas","Motorcyclist",124,618,2,2,0,0,124,618
+2012,"Tas","Other or unknown",7,10,2,2,1,1,,
+2012,"Tas","Pedal cyclist",91,200,2,2,0,0,91,200
+2012,"Tas","Pedestrian",51,434,2,2,0,0,51,434
+2012,"Tas","Pick-up truck or van occupant",,,1,1,1,1,,
+2012,"Vic","Bus occupant",33,148,2,2,0,0,33,148
+2012,"Vic","Car driver, passenger or unknown position",4062,14857,2,2,0,0,4062,14857
+2012,"Vic","Heavy transport driver, passenger or unknown position",116,529,2,2,0,0,116,529
+2012,"Vic","Motorcyclist",1505,6109,2,2,0,0,1505,6109
+2012,"Vic","Other or unknown",103,442,2,2,0,0,103,442
+2012,"Vic","Pedal cyclist",1530,3865,2,2,0,0,1530,3865
+2012,"Vic","Pedestrian",675,3845,2,2,0,0,675,3845
+2012,"Vic","Pick-up truck or van occupant",74,450,2,2,0,0,74,450
+2012,"WA","Bus occupant",24,100,2,2,0,0,24,100
+2012,"WA","Car driver, passenger or unknown position",1568,8384,2,2,0,0,1568,8384
+2012,"WA","Heavy transport driver, passenger or unknown position",50,334,2,2,0,0,50,334
+2012,"WA","Motorcyclist",909,5388,2,2,0,0,909,5388
+2012,"WA","Other or unknown",88,325,2,2,0,0,88,325
+2012,"WA","Pedal cyclist",587,1569,2,2,0,0,587,1569
+2012,"WA","Pedestrian",242,1649,2,2,0,0,242,1649
+2012,"WA","Pick-up truck or van occupant",25,150,2,2,0,0,25,150
+2013,"ACT","Bus occupant",,,2,2,2,2,,
+2013,"ACT","Car driver, passenger or unknown position",212,945,2,2,0,0,212,945
+2013,"ACT","Heavy transport driver, passenger or unknown position",,,1,1,1,1,,
+2013,"ACT","Motorcyclist",137,611,2,2,0,0,137,611
+2013,"ACT","Other or unknown",5,42,2,2,1,1,,
+2013,"ACT","Pedal cyclist",174,475,2,2,0,0,174,475
+2013,"ACT","Pedestrian",33,357,2,2,0,0,33,357
+2013,"ACT","Pick-up truck or van occupant",,,1,1,1,1,,
+2013,"NSW","Bus occupant",82,441,2,2,0,0,82,441
+2013,"NSW","Car driver, passenger or unknown position",5585,20913,2,2,0,0,5585,20913
+2013,"NSW","Heavy transport driver, passenger or unknown position",127,563,2,2,0,0,127,563
+2013,"NSW","Motorcyclist",2570,12130,2,2,0,0,2570,12130
+2013,"NSW","Other or unknown",162,913,2,2,0,0,162,913
+2013,"NSW","Pedal cyclist",1835,4961,2,2,0,0,1835,4961
+2013,"NSW","Pedestrian",993,6819,2,2,0,0,993,6819
+2013,"NSW","Pick-up truck or van occupant",67,299,2,2,0,0,67,299
+2013,"NT","Bus occupant",,,2,2,2,2,,
+2013,"NT","Car driver, passenger or unknown position",296,1820,2,2,0,0,296,1820
+2013,"NT","Heavy transport driver, passenger or unknown position",,,2,2,2,2,,
+2013,"NT","Motorcyclist",121,952,2,2,0,0,121,952
+2013,"NT","Other or unknown",,,2,2,2,2,,
+2013,"NT","Pedal cyclist",70,251,2,2,0,0,70,251
+2013,"NT","Pedestrian",42,432,2,2,0,0,42,432
+2013,"NT","Pick-up truck or van occupant",6,59,2,2,1,1,,
+2013,"Qld","Bus occupant",37,143,2,2,0,0,37,143
+2013,"Qld","Car driver, passenger or unknown position",3658,12494,2,2,0,0,3658,12494
+2013,"Qld","Heavy transport driver, passenger or unknown position",165,719,2,2,0,0,165,719
+2013,"Qld","Motorcyclist",2047,8925,2,2,0,0,2047,8925
+2013,"Qld","Other or unknown",140,509,2,2,0,0,140,509
+2013,"Qld","Pedal cyclist",1321,3517,2,2,0,0,1321,3517
+2013,"Qld","Pedestrian",400,2446,2,2,0,0,400,2446
+2013,"Qld","Pick-up truck or van occupant",53,266,2,2,0,0,53,266
+2013,"SA","Bus occupant",16,58,2,2,0,0,16,58
+2013,"SA","Car driver, passenger or unknown position",1106,5513,2,2,0,0,1106,5513
+2013,"SA","Heavy transport driver, passenger or unknown position",25,202,2,2,0,0,25,202
+2013,"SA","Motorcyclist",455,2718,2,2,0,0,455,2718
+2013,"SA","Other or unknown",27,77,2,2,0,0,27,77
+2013,"SA","Pedal cyclist",400,1412,2,2,0,0,400,1412
+2013,"SA","Pedestrian",172,1497,2,2,0,0,172,1497
+2013,"SA","Pick-up truck or van occupant",20,94,2,2,0,0,20,94
+2013,"Tas","Bus occupant",,,1,1,1,1,,
+2013,"Tas","Car driver, passenger or unknown position",265,1348,2,2,0,0,265,1348
+2013,"Tas","Heavy transport driver, passenger or unknown position",,,1,1,1,1,,
+2013,"Tas","Motorcyclist",149,628,2,2,0,0,149,628
+2013,"Tas","Other or unknown",9,81,2,2,1,1,,
+2013,"Tas","Pedal cyclist",94,298,2,2,0,0,94,298
+2013,"Tas","Pedestrian",43,483,2,2,0,0,43,483
+2013,"Tas","Pick-up truck or van occupant",,,2,2,2,2,,
+2013,"Vic","Bus occupant",45,175,2,2,0,0,45,175
+2013,"Vic","Car driver, passenger or unknown position",3689,13552,2,2,0,0,3689,13552
+2013,"Vic","Heavy transport driver, passenger or unknown position",103,558,2,2,0,0,103,558
+2013,"Vic","Motorcyclist",1521,5998,2,2,0,0,1521,5998
+2013,"Vic","Other or unknown",118,480,2,2,0,0,118,480
+2013,"Vic","Pedal cyclist",1583,3944,2,2,0,0,1583,3944
+2013,"Vic","Pedestrian",673,4071,2,2,0,0,673,4071
+2013,"Vic","Pick-up truck or van occupant",52,288,2,2,0,0,52,288
+2013,"WA","Bus occupant",30,113,2,2,0,0,30,113
+2013,"WA","Car driver, passenger or unknown position",1452,7082,2,2,0,0,1452,7082
+2013,"WA","Heavy transport driver, passenger or unknown position",40,342,2,2,0,0,40,342
+2013,"WA","Motorcyclist",958,5298,2,2,0,0,958,5298
+2013,"WA","Other or unknown",56,251,2,2,0,0,56,251
+2013,"WA","Pedal cyclist",675,2203,2,2,0,0,675,2203
+2013,"WA","Pedestrian",245,1696,2,2,0,0,245,1696
+2013,"WA","Pick-up truck or van occupant",19,241,2,2,0,0,19,241
+2014,"ACT","Bus occupant",,,2,2,2,2,,
+2014,"ACT","Car driver, passenger or unknown position",232,943,2,2,0,0,232,943
+2014,"ACT","Heavy transport driver, passenger or unknown position",,,2,2,2,2,,
+2014,"ACT","Motorcyclist",102,523,2,2,0,0,102,523
+2014,"ACT","Other or unknown",,,2,2,2,2,,
+2014,"ACT","Pedal cyclist",179,430,2,2,0,0,179,430
+2014,"ACT","Pedestrian",20,111,2,2,0,0,20,111
+2014,"NSW","Bus occupant",107,628,2,2,0,0,107,628
+2014,"NSW","Car driver, passenger or unknown position",5319,20508,2,2,0,0,5319,20508
+2014,"NSW","Heavy transport driver, passenger or unknown position",145,664,2,2,0,0,145,664
+2014,"NSW","Motorcyclist",2636,11079,2,2,0,0,2636,11079
+2014,"NSW","Other or unknown",131,554,2,2,0,0,131,554
+2014,"NSW","Pedal cyclist",1902,4999,2,2,0,0,1902,4999
+2014,"NSW","Pedestrian",1000,7285,2,2,0,0,1000,7285
+2014,"NSW","Pick-up truck or van occupant",73,323,2,2,0,0,73,323
+2014,"NT","Bus occupant",7,43,1,1,0,0,,
+2014,"NT","Car driver, passenger or unknown position",276,1331,2,2,0,0,276,1331
+2014,"NT","Heavy transport driver, passenger or unknown position",5,51,2,2,1,1,,
+2014,"NT","Motorcyclist",150,898,2,2,0,0,150,898
+2014,"NT","Other or unknown",,,2,2,2,2,,
+2014,"NT","Pedal cyclist",65,170,2,2,0,0,65,170
+2014,"NT","Pedestrian",59,418,2,2,0,0,59,418
+2014,"NT","Pick-up truck or van occupant",,,2,2,2,2,,
+2014,"Qld","Bus occupant",49,292,2,2,0,0,49,292
+2014,"Qld","Car driver, passenger or unknown position",3580,12875,2,2,0,0,3580,12875
+2014,"Qld","Heavy transport driver, passenger or unknown position",146,882,2,2,0,0,146,882
+2014,"Qld","Motorcyclist",2070,8517,2,2,0,0,2070,8517
+2014,"Qld","Other or unknown",134,408,2,2,0,0,134,408
+2014,"Qld","Pedal cyclist",1333,3497,2,2,0,0,1333,3497
+2014,"Qld","Pedestrian",372,2377,2,2,0,0,372,2377
+2014,"Qld","Pick-up truck or van occupant",41,168,2,2,0,0,41,168
+2014,"SA","Bus occupant",8,28,2,2,1,1,,
+2014,"SA","Car driver, passenger or unknown position",1066,5217,2,2,0,0,1066,5217
+2014,"SA","Heavy transport driver, passenger or unknown position",35,112,2,2,0,0,35,112
+2014,"SA","Motorcyclist",557,2370,2,2,0,0,557,2370
+2014,"SA","Other or unknown",16,51,2,2,1,1,,
+2014,"SA","Pedal cyclist",494,1508,2,2,0,0,494,1508
+2014,"SA","Pedestrian",162,1721,2,2,0,0,162,1721
+2014,"SA","Pick-up truck or van occupant",26,71,2,2,0,0,26,71
+2014,"Tas","Bus occupant",,,2,2,2,2,,
+2014,"Tas","Car driver, passenger or unknown position",261,1381,2,2,0,0,261,1381
+2014,"Tas","Heavy transport driver, passenger or unknown position",,,2,2,2,2,,
+2014,"Tas","Motorcyclist",204,787,2,2,0,0,204,787
+2014,"Tas","Other or unknown",9,20,2,2,1,1,,
+2014,"Tas","Pedal cyclist",111,357,2,2,0,0,111,357
+2014,"Tas","Pedestrian",45,284,2,2,0,0,45,284
+2014,"Tas","Pick-up truck or van occupant",,,2,2,2,2,,
+2014,"Vic","Bus occupant",57,284,2,2,0,0,57,284
+2014,"Vic","Car driver, passenger or unknown position",4070,13176,2,2,0,0,4070,13176
+2014,"Vic","Heavy transport driver, passenger or unknown position",107,609,2,2,0,0,107,609
+2014,"Vic","Motorcyclist",1654,6257,2,2,0,0,1654,6257
+2014,"Vic","Other or unknown",115,400,2,2,0,0,115,400
+2014,"Vic","Pedal cyclist",1819,4236,2,2,0,0,1819,4236
+2014,"Vic","Pedestrian",643,3741,2,2,0,0,643,3741
+2014,"Vic","Pick-up truck or van occupant",58,322,2,2,0,0,58,322
+2014,"WA","Bus occupant",29,96,2,2,0,0,29,96
+2014,"WA","Car driver, passenger or unknown position",1282,7032,2,2,0,0,1282,7032
+2014,"WA","Heavy transport driver, passenger or unknown position",35,209,2,2,0,0,35,209
+2014,"WA","Motorcyclist",865,5326,2,2,0,0,865,5326
+2014,"WA","Other or unknown",69,247,2,2,0,0,69,247
+2014,"WA","Pedal cyclist",657,2026,2,2,0,0,657,2026
+2014,"WA","Pedestrian",198,1582,2,2,0,0,198,1582
+2014,"WA","Pick-up truck or van occupant",19,71,2,2,0,0,19,71
+2015,"ACT","Bus occupant",12,51,2,2,1,1,,
+2015,"ACT","Car driver, passenger or unknown position",275,1163,2,2,0,0,275,1163
+2015,"ACT","Heavy transport driver, passenger or unknown position",6,6,2,2,1,1,,
+2015,"ACT","Motorcyclist",145,703,2,2,0,0,145,703
+2015,"ACT","Other or unknown",,,2,2,2,2,,
+2015,"ACT","Pedal cyclist",222,665,2,2,0,0,222,665
+2015,"ACT","Pedestrian",27,260,2,2,0,0,27,260
+2015,"NSW","Bus occupant",96,628,2,2,0,0,96,628
+2015,"NSW","Car driver, passenger or unknown position",5428,25378,2,2,0,0,5428,25378
+2015,"NSW","Heavy transport driver, passenger or unknown position",163,1139,2,2,0,0,163,1139
+2015,"NSW","Motorcyclist",2459,13849,2,2,0,0,2459,13849
+2015,"NSW","Other or unknown",129,747,2,2,0,0,129,747
+2015,"NSW","Pedal cyclist",1793,4896,2,2,0,0,1793,4896
+2015,"NSW","Pedestrian",951,7378,2,2,0,0,951,7378
+2015,"NSW","Pick-up truck or van occupant",65,316,2,2,0,0,65,316
+2015,"NT","Bus occupant",,,2,2,2,2,,
+2015,"NT","Car driver, passenger or unknown position",335,1607,2,2,0,0,335,1607
+2015,"NT","Heavy transport driver, passenger or unknown position",,,2,2,2,2,,
+2015,"NT","Motorcyclist",169,764,2,2,0,0,169,764
+2015,"NT","Other or unknown",,,2,2,2,2,,
+2015,"NT","Pedal cyclist",81,213,2,2,0,0,81,213
+2015,"NT","Pedestrian",71,702,2,2,0,0,71,702
+2015,"NT","Pick-up truck or van occupant",19,72,2,2,0,0,19,72
+2015,"Qld","Bus occupant",40,141,2,2,0,0,40,141
+2015,"Qld","Car driver, passenger or unknown position",4013,15668,2,2,0,0,4013,15668
+2015,"Qld","Heavy transport driver, passenger or unknown position",141,828,2,2,0,0,141,828
+2015,"Qld","Motorcyclist",2144,10155,2,2,0,0,2144,10155
+2015,"Qld","Other or unknown",113,612,2,2,0,0,113,612
+2015,"Qld","Pedal cyclist",1378,3660,2,2,0,0,1378,3660
+2015,"Qld","Pedestrian",427,2825,2,2,0,0,427,2825
+2015,"Qld","Pick-up truck or van occupant",50,381,2,2,0,0,50,381
+2015,"SA","Bus occupant",6,15,2,2,1,1,,
+2015,"SA","Car driver, passenger or unknown position",1193,5571,2,2,0,0,1193,5571
+2015,"SA","Heavy transport driver, passenger or unknown position",17,40,2,2,1,1,,
+2015,"SA","Motorcyclist",549,3009,2,2,0,0,549,3009
+2015,"SA","Other or unknown",32,116,2,2,0,0,32,116
+2015,"SA","Pedal cyclist",517,1342,2,2,0,0,517,1342
+2015,"SA","Pedestrian",121,922,2,2,0,0,121,922
+2015,"SA","Pick-up truck or van occupant",12,96,2,2,0,0,12,96
+2015,"Tas","Bus occupant",,,1,1,1,1,,
+2015,"Tas","Car driver, passenger or unknown position",325,1674,2,2,0,0,325,1674
+2015,"Tas","Heavy transport driver, passenger or unknown position",8,33,2,2,1,1,,
+2015,"Tas","Motorcyclist",197,809,2,2,0,0,197,809
+2015,"Tas","Other or unknown",9,65,2,2,1,1,,
+2015,"Tas","Pedal cyclist",93,344,2,2,0,0,93,344
+2015,"Tas","Pedestrian",35,450,2,2,0,0,35,450
+2015,"Tas","Pick-up truck or van occupant",,,1,1,1,1,,
+2015,"Vic","Bus occupant",60,473,2,2,0,0,60,473
+2015,"Vic","Car driver, passenger or unknown position",4558,25027,2,2,0,0,4558,25027
+2015,"Vic","Heavy transport driver, passenger or unknown position",107,504,2,2,0,0,107,504
+2015,"Vic","Motorcyclist",1694,9946,2,2,0,0,1694,9946
+2015,"Vic","Other or unknown",122,607,2,2,0,0,122,607
+2015,"Vic","Pedal cyclist",1894,5517,2,2,0,0,1894,5517
+2015,"Vic","Pedestrian",700,7649,2,2,0,0,700,7649
+2015,"Vic","Pick-up truck or van occupant",63,349,2,2,0,0,63,349
+2015,"WA","Bus occupant",13,100,2,2,1,1,,
+2015,"WA","Car driver, passenger or unknown position",1372,8942,2,2,0,0,1372,8942
+2015,"WA","Heavy transport driver, passenger or unknown position",33,261,2,2,0,0,33,261
+2015,"WA","Motorcyclist",842,5135,2,2,0,0,842,5135
+2015,"WA","Other or unknown",70,225,2,2,0,0,70,225
+2015,"WA","Pedal cyclist",621,1963,2,2,0,0,621,1963
+2015,"WA","Pedestrian",204,1714,2,2,0,0,204,1714
+2015,"WA","Pick-up truck or van occupant",8,29,2,2,1,1,,
+2016,"ACT","Bus occupant",,,2,2,2,2,,
+2016,"ACT","Car driver, passenger or unknown position",250,1163,2,2,0,0,250,1163
+2016,"ACT","Heavy transport driver, passenger or unknown position",,,1,1,1,1,,
+2016,"ACT","Motorcyclist",147,627,2,2,0,0,147,627
+2016,"ACT","Other or unknown",5,5,2,2,1,1,,
+2016,"ACT","Pedal cyclist",215,513,2,2,0,0,215,513
+2016,"ACT","Pedestrian",28,277,2,2,0,0,28,277
+2016,"ACT","Pick-up truck or van occupant",,,2,2,2,2,,
+2016,"NSW","Bus occupant",114,526,2,2,0,0,114,526
+2016,"NSW","Car driver, passenger or unknown position",5639,25633,2,2,0,0,5639,25633
+2016,"NSW","Heavy transport driver, passenger or unknown position",133,1016,2,2,0,0,133,1016
+2016,"NSW","Motorcyclist",2648,16375,2,2,0,0,2648,16375
+2016,"NSW","Other or unknown",134,853,2,2,0,0,134,853
+2016,"NSW","Pedal cyclist",1775,5258,2,2,0,0,1775,5258
+2016,"NSW","Pedestrian",964,10468,2,2,0,0,964,10468
+2016,"NSW","Pick-up truck or van occupant",67,220,2,2,0,0,67,220
+2016,"NT","Bus occupant",5,11,2,2,1,1,,
+2016,"NT","Car driver, passenger or unknown position",374,1821,2,2,0,0,374,1821
+2016,"NT","Heavy transport driver, passenger or unknown position",5,11,2,2,1,1,,
+2016,"NT","Motorcyclist",151,720,2,2,0,0,151,720
+2016,"NT","Other or unknown",6,21,2,2,1,1,,
+2016,"NT","Pedal cyclist",70,171,2,2,0,0,70,171
+2016,"NT","Pedestrian",59,743,2,2,0,0,59,743
+2016,"NT","Pick-up truck or van occupant",12,152,2,2,1,1,,
+2016,"Qld","Bus occupant",41,402,2,2,0,0,41,402
+2016,"Qld","Car driver, passenger or unknown position",4260,17819,2,2,0,0,4260,17819
+2016,"Qld","Heavy transport driver, passenger or unknown position",142,852,2,2,0,0,142,852
+2016,"Qld","Motorcyclist",2159,12016,2,2,0,0,2159,12016
+2016,"Qld","Other or unknown",146,887,2,2,0,0,146,887
+2016,"Qld","Pedal cyclist",1442,3920,2,2,0,0,1442,3920
+2016,"Qld","Pedestrian",455,3419,2,2,0,0,455,3419
+2016,"Qld","Pick-up truck or van occupant",57,502,2,2,0,0,57,502
+2016,"SA","Bus occupant",14,71,2,2,0,0,14,71
+2016,"SA","Car driver, passenger or unknown position",1292,6641,2,2,0,0,1292,6641
+2016,"SA","Heavy transport driver, passenger or unknown position",39,254,2,2,0,0,39,254
+2016,"SA","Motorcyclist",546,2902,2,2,0,0,546,2902
+2016,"SA","Other or unknown",46,168,2,2,0,0,46,168
+2016,"SA","Pedal cyclist",527,1417,2,2,0,0,527,1417
+2016,"SA","Pedestrian",168,1657,2,2,0,0,168,1657
+2016,"SA","Pick-up truck or van occupant",22,85,2,2,0,0,22,85
+2016,"Tas","Bus occupant",,,2,2,2,2,,
+2016,"Tas","Car driver, passenger or unknown position",310,2040,2,2,0,0,310,2040
+2016,"Tas","Heavy transport driver, passenger or unknown position",8,70,2,2,1,1,,
+2016,"Tas","Motorcyclist",171,1096,2,2,0,0,171,1096
+2016,"Tas","Other or unknown",15,224,2,2,0,0,15,224
+2016,"Tas","Pedal cyclist",96,176,2,2,0,0,96,176
+2016,"Tas","Pedestrian",41,213,2,2,0,0,41,213
+2016,"Tas","Pick-up truck or van occupant",5,90,2,2,1,1,,
+2016,"Vic","Bus occupant",63,625,2,2,0,0,63,625
+2016,"Vic","Car driver, passenger or unknown position",5324,33708,2,2,0,0,5324,33708
+2016,"Vic","Heavy transport driver, passenger or unknown position",110,1113,2,2,0,0,110,1113
+2016,"Vic","Motorcyclist",1806,12516,2,2,0,0,1806,12516
+2016,"Vic","Other or unknown",173,1259,2,2,0,0,173,1259
+2016,"Vic","Pedal cyclist",2008,6608,2,2,0,0,2008,6608
+2016,"Vic","Pedestrian",800,11119,2,2,0,0,800,11119
+2016,"Vic","Pick-up truck or van occupant",76,830,2,2,0,0,76,830
+2016,"WA","Bus occupant",21,107,2,2,0,0,21,107
+2016,"WA","Car driver, passenger or unknown position",1252,10058,2,2,0,0,1252,10058
+2016,"WA","Heavy transport driver, passenger or unknown position",34,444,2,2,0,0,34,444
+2016,"WA","Motorcyclist",802,6338,2,2,0,0,802,6338
+2016,"WA","Other or unknown",68,412,2,2,0,0,68,412
+2016,"WA","Pedal cyclist",652,2264,2,2,0,0,652,2264
+2016,"WA","Pedestrian",166,2012,2,2,0,0,166,2012
+2016,"WA","Pick-up truck or van occupant",36,267,2,2,0,0,36,267
+2017,"ACT","Bus occupant",,,2,2,2,2,,
+2017,"ACT","Car driver, passenger or unknown position",250,1199,2,2,0,0,250,1199
+2017,"ACT","Heavy transport driver, passenger or unknown position",,,2,2,2,2,,
+2017,"ACT","Motorcyclist",119,454,2,2,0,0,119,454
+2017,"ACT","Other or unknown",,,2,2,2,2,,
+2017,"ACT","Pedal cyclist",211,609,2,2,0,0,211,609
+2017,"ACT","Pedestrian",34,291,2,2,0,0,34,291
+2017,"ACT","Pick-up truck or van occupant",,,1,1,1,1,,
+2017,"NSW","Bus occupant",109,736,2,2,0,0,109,736
+2017,"NSW","Car driver, passenger or unknown position",5295,23955,2,2,0,0,5295,23955
+2017,"NSW","Heavy transport driver, passenger or unknown position",147,770,2,2,0,0,147,770
+2017,"NSW","Motorcyclist",2526,16369,2,2,0,0,2526,16369
+2017,"NSW","Other or unknown",137,1086,2,2,0,0,137,1086
+2017,"NSW","Pedal cyclist",1791,6632,2,2,0,0,1791,6632
+2017,"NSW","Pedestrian",929,9657,2,2,0,0,929,9657
+2017,"NSW","Pick-up truck or van occupant",82,309,2,2,0,0,82,309
+2017,"NT","Car driver, passenger or unknown position",366,2091,2,2,0,0,366,2091
+2017,"NT","Heavy transport driver, passenger or unknown position",7,44,2,2,1,1,,
+2017,"NT","Motorcyclist",149,881,2,2,0,0,149,881
+2017,"NT","Other or unknown",9,60,2,2,1,1,,
+2017,"NT","Pedal cyclist",74,196,2,2,0,0,74,196
+2017,"NT","Pedestrian",79,634,2,2,0,0,79,634
+2017,"NT","Pick-up truck or van occupant",,,2,2,2,2,,
+2017,"Qld","Bus occupant",28,175,2,2,0,0,28,175
+2017,"Qld","Car driver, passenger or unknown position",4559,18461,2,2,0,0,4559,18461
+2017,"Qld","Heavy transport driver, passenger or unknown position",170,1082,2,2,0,0,170,1082
+2017,"Qld","Motorcyclist",2208,11175,2,2,0,0,2208,11175
+2017,"Qld","Other or unknown",135,886,2,2,0,0,135,886
+2017,"Qld","Pedal cyclist",1542,4061,2,2,0,0,1542,4061
+2017,"Qld","Pedestrian",439,3834,2,2,0,0,439,3834
+2017,"Qld","Pick-up truck or van occupant",53,190,2,2,0,0,53,190
+2017,"SA","Bus occupant",15,44,2,2,0,0,15,44
+2017,"SA","Car driver, passenger or unknown position",1151,6903,2,2,0,0,1151,6903
+2017,"SA","Heavy transport driver, passenger or unknown position",31,102,2,2,0,0,31,102
+2017,"SA","Motorcyclist",531,3244,2,2,0,0,531,3244
+2017,"SA","Other or unknown",55,525,2,2,0,0,55,525
+2017,"SA","Pedal cyclist",469,1305,2,2,0,0,469,1305
+2017,"SA","Pedestrian",127,1551,2,2,0,0,127,1551
+2017,"SA","Pick-up truck or van occupant",15,105,2,2,0,0,15,105
+2017,"Tas","Bus occupant",,,2,2,2,2,,
+2017,"Tas","Car driver, passenger or unknown position",310,1854,2,2,0,0,310,1854
+2017,"Tas","Heavy transport driver, passenger or unknown position",5,53,2,2,1,1,,
+2017,"Tas","Motorcyclist",169,1044,2,2,0,0,169,1044
+2017,"Tas","Other or unknown",8,65,2,2,1,1,,
+2017,"Tas","Pedal cyclist",107,626,2,2,0,0,107,626
+2017,"Tas","Pedestrian",34,313,2,2,0,0,34,313
+2017,"Tas","Pick-up truck or van occupant",,,2,2,2,2,,
+2017,"Vic","Bus occupant",73,429,2,2,0,0,73,429
+2017,"Vic","Car driver, passenger or unknown position",5528,28924,2,2,0,0,5528,28924
+2017,"Vic","Heavy transport driver, passenger or unknown position",126,764,2,2,0,0,126,764
+2017,"Vic","Motorcyclist",1979,13406,2,2,0,0,1979,13406
+2017,"Vic","Other or unknown",146,951,2,2,0,0,146,951
+2017,"Vic","Pedal cyclist",2089,6055,2,2,0,0,2089,6055
+2017,"Vic","Pedestrian",786,12837,2,2,0,0,786,12837
+2017,"Vic","Pick-up truck or van occupant",67,688,2,2,0,0,67,688
+2017,"WA","Bus occupant",15,56,2,2,0,0,15,56
+2017,"WA","Car driver, passenger or unknown position",1277,9231,2,2,0,0,1277,9231
+2017,"WA","Heavy transport driver, passenger or unknown position",29,172,2,2,0,0,29,172
+2017,"WA","Motorcyclist",931,5439,2,2,0,0,931,5439
+2017,"WA","Other or unknown",87,303,2,2,0,0,87,303
+2017,"WA","Pedal cyclist",637,1746,2,2,0,0,637,1746
+2017,"WA","Pedestrian",194,1876,2,2,0,0,194,1876
+2017,"WA","Pick-up truck or van occupant",25,337,2,2,0,0,25,337
+2018,"ACT","Bus occupant",,,1,1,1,1,,
+2018,"ACT","Car driver, passenger or unknown position",287,1210,2,2,0,0,287,1210
+2018,"ACT","Heavy transport driver, passenger or unknown position",,,2,2,2,2,,
+2018,"ACT","Motorcyclist",161,1023,2,2,0,0,161,1023
+2018,"ACT","Other or unknown",9,41,2,2,1,1,,
+2018,"ACT","Pedal cyclist",217,399,2,2,0,0,217,399
+2018,"ACT","Pedestrian",24,228,2,2,0,0,24,228
+2018,"ACT","Pick-up truck or van occupant",,,2,2,2,2,,
+2018,"NSW","Bus occupant",92,522,2,2,0,0,92,522
+2018,"NSW","Car driver, passenger or unknown position",4469,26020,2,2,0,0,4469,26020
+2018,"NSW","Heavy transport driver, passenger or unknown position",151,1476,2,2,0,0,151,1476
+2018,"NSW","Motorcyclist",2347,14941,2,2,0,0,2347,14941
+2018,"NSW","Other or unknown",163,1282,2,2,0,0,163,1282
+2018,"NSW","Pedal cyclist",1681,5765,2,2,0,0,1681,5765
+2018,"NSW","Pedestrian",823,9316,2,2,0,0,823,9316
+2018,"NSW","Pick-up truck or van occupant",68,202,2,2,0,0,68,202
+2018,"NT","Bus occupant",,,2,2,2,2,,
+2018,"NT","Car driver, passenger or unknown position",488,3073,2,2,0,0,488,3073
+2018,"NT","Heavy transport driver, passenger or unknown position",,,2,2,2,2,,
+2018,"NT","Motorcyclist",169,1028,2,2,0,0,169,1028
+2018,"NT","Other or unknown",7,189,2,2,1,1,,
+2018,"NT","Pedal cyclist",71,244,2,2,0,0,71,244
+2018,"NT","Pedestrian",73,584,2,2,0,0,73,584
+2018,"NT","Pick-up truck or van occupant",7,9,2,2,1,1,,
+2018,"Qld","Bus occupant",37,95,2,2,0,0,37,95
+2018,"Qld","Car driver, passenger or unknown position",4823,18616,2,2,0,0,4823,18616
+2018,"Qld","Heavy transport driver, passenger or unknown position",163,937,2,2,0,0,163,937
+2018,"Qld","Motorcyclist",2320,10780,2,2,0,0,2320,10780
+2018,"Qld","Other or unknown",131,690,2,2,0,0,131,690
+2018,"Qld","Pedal cyclist",1408,4045,2,2,0,0,1408,4045
+2018,"Qld","Pedestrian",430,3108,2,2,0,0,430,3108
+2018,"Qld","Pick-up truck or van occupant",69,568,2,2,0,0,69,568
+2018,"SA","Bus occupant",9,86,2,2,1,1,,
+2018,"SA","Car driver, passenger or unknown position",1190,5760,2,2,0,0,1190,5760
+2018,"SA","Heavy transport driver, passenger or unknown position",20,195,2,2,0,0,20,195
+2018,"SA","Motorcyclist",559,3160,2,2,0,0,559,3160
+2018,"SA","Other or unknown",51,202,2,2,0,0,51,202
+2018,"SA","Pedal cyclist",496,1716,2,2,0,0,496,1716
+2018,"SA","Pedestrian",148,1288,2,2,0,0,148,1288
+2018,"SA","Pick-up truck or van occupant",8,204,2,2,1,1,,
+2018,"Tas","Bus occupant",,,2,2,2,2,,
+2018,"Tas","Car driver, passenger or unknown position",404,2258,2,2,0,0,404,2258
+2018,"Tas","Heavy transport driver, passenger or unknown position",8,82,2,2,1,1,,
+2018,"Tas","Motorcyclist",171,936,2,2,0,0,171,936
+2018,"Tas","Other or unknown",15,115,2,2,0,0,15,115
+2018,"Tas","Pedal cyclist",109,340,2,2,0,0,109,340
+2018,"Tas","Pedestrian",59,765,2,2,0,0,59,765
+2018,"Tas","Pick-up truck or van occupant",5,62,2,2,1,1,,
+2018,"Vic","Bus occupant",73,542,2,2,0,0,73,542
+2018,"Vic","Car driver, passenger or unknown position",6099,31404,2,2,0,0,6099,31404
+2018,"Vic","Heavy transport driver, passenger or unknown position",143,633,2,2,0,0,143,633
+2018,"Vic","Motorcyclist",1944,14361,2,2,0,0,1944,14361
+2018,"Vic","Other or unknown",150,1449,2,2,0,0,150,1449
+2018,"Vic","Pedal cyclist",2144,6179,2,2,0,0,2144,6179
+2018,"Vic","Pedestrian",830,8808,2,2,0,0,830,8808
+2018,"Vic","Pick-up truck or van occupant",70,468,2,2,0,0,70,468
+2018,"WA","Bus occupant",12,99,2,2,0,0,12,99
+2018,"WA","Car driver, passenger or unknown position",1485,6987,2,2,0,0,1485,6987
+2018,"WA","Heavy transport driver, passenger or unknown position",46,157,2,2,0,0,46,157
+2018,"WA","Motorcyclist",788,4155,2,2,0,0,788,4155
+2018,"WA","Other or unknown",60,298,2,2,0,0,60,298
+2018,"WA","Pedal cyclist",665,1678,2,2,0,0,665,1678
+2018,"WA","Pedestrian",189,1588,2,2,0,0,189,1588
+2018,"WA","Pick-up truck or van occupant",29,118,2,2,0,0,29,118
+2019,"ACT","Bus occupant",,,1,1,1,1,,
+2019,"ACT","Car driver, passenger or unknown position",279,1077,2,2,0,0,279,1077
+2019,"ACT","Heavy transport driver, passenger or unknown position",,,2,2,2,2,,
+2019,"ACT","Motorcyclist",136,908,2,2,0,0,136,908
+2019,"ACT","Other or unknown",,,2,2,2,2,,
+2019,"ACT","Pedal cyclist",218,664,2,2,0,0,218,664
+2019,"ACT","Pedestrian",22,114,2,2,0,0,22,114
+2019,"NSW","Bus occupant",97,357,2,2,0,0,97,357
+2019,"NSW","Car driver, passenger or unknown position",4397,26054,2,2,0,0,4397,26054
+2019,"NSW","Heavy transport driver, passenger or unknown position",127,1080,2,2,0,0,127,1080
+2019,"NSW","Motorcyclist",2565,16854,2,2,0,0,2565,16854
+2019,"NSW","Other or unknown",168,2047,2,2,0,0,168,2047
+2019,"NSW","Pedal cyclist",1678,5724,2,2,0,0,1678,5724
+2019,"NSW","Pedestrian",858,10676,2,2,0,0,858,10676
+2019,"NSW","Pick-up truck or van occupant",52,206,2,2,0,0,52,206
+2019,"NT","Bus occupant",,,2,2,2,2,,
+2019,"NT","Car driver, passenger or unknown position",347,1866,2,2,0,0,347,1866
+2019,"NT","Heavy transport driver, passenger or unknown position",,,2,2,2,2,,
+2019,"NT","Motorcyclist",153,780,2,2,0,0,153,780
+2019,"NT","Other or unknown",17,214,2,2,0,0,17,214
+2019,"NT","Pedal cyclist",84,420,2,2,0,0,84,420
+2019,"NT","Pedestrian",38,409,2,2,0,0,38,409
+2019,"NT","Pick-up truck or van occupant",7,56,2,2,1,1,,
+2019,"Qld","Bus occupant",39,146,2,2,0,0,39,146
+2019,"Qld","Car driver, passenger or unknown position",4829,17647,2,2,0,0,4829,17647
+2019,"Qld","Heavy transport driver, passenger or unknown position",165,841,2,2,0,0,165,841
+2019,"Qld","Motorcyclist",2322,12608,2,2,0,0,2322,12608
+2019,"Qld","Other or unknown",120,641,2,2,0,0,120,641
+2019,"Qld","Pedal cyclist",1531,4242,2,2,0,0,1531,4242
+2019,"Qld","Pedestrian",444,3718,2,2,0,0,444,3718
+2019,"Qld","Pick-up truck or van occupant",65,346,2,2,0,0,65,346
+2019,"SA","Bus occupant",14,36,2,2,0,0,14,36
+2019,"SA","Car driver, passenger or unknown position",1075,5062,2,2,0,0,1075,5062
+2019,"SA","Heavy transport driver, passenger or unknown position",44,82,2,2,0,0,44,82
+2019,"SA","Motorcyclist",562,2306,2,2,0,0,562,2306
+2019,"SA","Other or unknown",23,155,2,2,1,1,,
+2019,"SA","Pedal cyclist",526,1563,2,2,0,0,526,1563
+2019,"SA","Pedestrian",167,1342,2,2,0,0,167,1342
+2019,"SA","Pick-up truck or van occupant",9,143,2,2,1,1,,
+2019,"Tas","Bus occupant",,,2,2,2,2,,
+2019,"Tas","Car driver, passenger or unknown position",344,1756,2,2,0,0,344,1756
+2019,"Tas","Heavy transport driver, passenger or unknown position",9,149,2,2,1,1,,
+2019,"Tas","Motorcyclist",148,1026,2,2,0,0,148,1026
+2019,"Tas","Other or unknown",11,105,2,2,1,1,,
+2019,"Tas","Pedal cyclist",121,252,2,2,0,0,121,252
+2019,"Tas","Pedestrian",53,508,2,2,0,0,53,508
+2019,"Tas","Pick-up truck or van occupant",,,2,2,2,2,,
+2019,"Vic","Bus occupant",67,191,2,2,0,0,67,191
+2019,"Vic","Car driver, passenger or unknown position",5996,28974,2,2,0,0,5996,28974
+2019,"Vic","Heavy transport driver, passenger or unknown position",122,900,2,2,0,0,122,900
+2019,"Vic","Motorcyclist",1939,13405,2,2,0,0,1939,13405
+2019,"Vic","Other or unknown",169,998,2,2,0,0,169,998
+2019,"Vic","Pedal cyclist",2215,7341,2,2,0,0,2215,7341
+2019,"Vic","Pedestrian",815,8816,2,2,0,0,815,8816
+2019,"Vic","Pick-up truck or van occupant",69,384,2,2,0,0,69,384
+2019,"WA","Bus occupant",16,74,2,2,0,0,16,74
+2019,"WA","Car driver, passenger or unknown position",1540,7575,2,2,0,0,1540,7575
+2019,"WA","Heavy transport driver, passenger or unknown position",40,340,2,2,0,0,40,340
+2019,"WA","Motorcyclist",886,5169,2,2,0,0,886,5169
+2019,"WA","Other or unknown",62,335,2,2,0,0,62,335
+2019,"WA","Pedal cyclist",735,2243,2,2,0,0,735,2243
+2019,"WA","Pedestrian",227,1967,2,2,0,0,227,1967
+2019,"WA","Pick-up truck or van occupant",28,119,2,2,0,0,28,119
+2020,"ACT","Bus occupant",,,2,2,2,2,,
+2020,"ACT","Car driver, passenger or unknown position",230,1251,2,2,0,0,230,1251
+2020,"ACT","Heavy transport driver, passenger or unknown position",,,1,1,1,1,,
+2020,"ACT","Motorcyclist",142,554,2,2,0,0,142,554
+2020,"ACT","Other or unknown",12,115,2,2,0,0,12,115
+2020,"ACT","Pedal cyclist",223,512,2,2,0,0,223,512
+2020,"ACT","Pedestrian",14,68,2,2,0,0,14,68
+2020,"ACT","Pick-up truck or van occupant",,,1,1,1,1,,
+2020,"NSW","Bus occupant",64,434,2,2,0,0,64,434
+2020,"NSW","Car driver, passenger or unknown position",3924,23971,2,2,0,0,3924,23971
+2020,"NSW","Heavy transport driver, passenger or unknown position",125,780,2,2,0,0,125,780
+2020,"NSW","Motorcyclist",2335,15262,2,2,0,0,2335,15262
+2020,"NSW","Other or unknown",138,1434,2,2,0,0,138,1434
+2020,"NSW","Pedal cyclist",1950,7366,2,2,0,0,1950,7366
+2020,"NSW","Pedestrian",660,8715,2,2,0,0,660,8715
+2020,"NSW","Pick-up truck or van occupant",78,409,2,2,0,0,78,409
+2020,"NT","Bus occupant",,,1,1,1,1,,
+2020,"NT","Car driver, passenger or unknown position",385,1815,2,2,0,0,385,1815
+2020,"NT","Heavy transport driver, passenger or unknown position",6,19,2,2,1,1,,
+2020,"NT","Motorcyclist",195,647,2,2,0,0,195,647
+2020,"NT","Other or unknown",23,110,2,2,0,0,23,110
+2020,"NT","Pedal cyclist",108,265,2,2,0,0,108,265
+2020,"NT","Pedestrian",56,530,2,2,0,0,56,530
+2020,"NT","Pick-up truck or van occupant",,,2,2,2,2,,
+2020,"Qld","Bus occupant",22,35,2,2,0,0,22,35
+2020,"Qld","Car driver, passenger or unknown position",4836,16554,2,2,0,0,4836,16554
+2020,"Qld","Heavy transport driver, passenger or unknown position",171,1029,2,2,0,0,171,1029
+2020,"Qld","Motorcyclist",2447,11306,2,2,0,0,2447,11306
+2020,"Qld","Other or unknown",142,804,2,2,0,0,142,804
+2020,"Qld","Pedal cyclist",1684,4710,2,2,0,0,1684,4710
+2020,"Qld","Pedestrian",414,3032,2,2,0,0,414,3032
+2020,"Qld","Pick-up truck or van occupant",85,380,2,2,0,0,85,380
+2020,"SA","Bus occupant",23,56,2,2,0,0,23,56
+2020,"SA","Car driver, passenger or unknown position",1089,5935,2,2,0,0,1089,5935
+2020,"SA","Heavy transport driver, passenger or unknown position",29,139,2,2,0,0,29,139
+2020,"SA","Motorcyclist",583,2964,2,2,0,0,583,2964
+2020,"SA","Other or unknown",32,91,2,2,0,0,32,91
+2020,"SA","Pedal cyclist",593,1763,2,2,0,0,593,1763
+2020,"SA","Pedestrian",131,1130,2,2,0,0,131,1130
+2020,"SA","Pick-up truck or van occupant",23,102,2,2,0,0,23,102
+2020,"Tas","Bus occupant",,,2,2,2,2,,
+2020,"Tas","Car driver, passenger or unknown position",378,1939,2,2,0,0,378,1939
+2020,"Tas","Heavy transport driver, passenger or unknown position",,,2,2,2,2,,
+2020,"Tas","Motorcyclist",192,717,2,2,0,0,192,717
+2020,"Tas","Other or unknown",12,45,2,2,0,0,12,45
+2020,"Tas","Pedal cyclist",133,335,2,2,0,0,133,335
+2020,"Tas","Pedestrian",36,286,2,2,0,0,36,286
+2020,"Tas","Pick-up truck or van occupant",7,15,2,2,1,1,,
+2020,"Vic","Bus occupant",34,191,2,2,0,0,34,191
+2020,"Vic","Car driver, passenger or unknown position",4661,23007,2,2,0,0,4661,23007
+2020,"Vic","Heavy transport driver, passenger or unknown position",103,824,2,2,0,0,103,824
+2020,"Vic","Motorcyclist",1682,9858,2,2,0,0,1682,9858
+2020,"Vic","Other or unknown",144,800,2,2,0,0,144,800
+2020,"Vic","Pedal cyclist",2645,6669,2,2,0,0,2645,6669
+2020,"Vic","Pedestrian",558,6214,2,2,0,0,558,6214
+2020,"Vic","Pick-up truck or van occupant",57,374,2,2,0,0,57,374
+2020,"WA","Bus occupant",20,65,2,2,0,0,20,65
+2020,"WA","Car driver, passenger or unknown position",1498,8650,2,2,0,0,1498,8650
+2020,"WA","Heavy transport driver, passenger or unknown position",44,191,2,2,0,0,44,191
+2020,"WA","Motorcyclist",949,5912,2,2,0,0,949,5912
+2020,"WA","Other or unknown",74,243,2,2,0,0,74,243
+2020,"WA","Pedal cyclist",834,2464,2,2,0,0,834,2464
+2020,"WA","Pedestrian",183,1127,2,2,0,0,183,1127
+2020,"WA","Pick-up truck or van occupant",34,136,2,2,0,0,34,136
+2021,"ACT","Car driver, passenger or unknown position",234,1037,2,2,0,0,234,1037
+2021,"ACT","Motorcyclist",144,541,2,2,0,0,144,541
+2021,"ACT","Other or unknown",,,2,2,2,2,,
+2021,"ACT","Pedal cyclist",333,964,2,2,0,0,333,964
+2021,"ACT","Pedestrian",22,190,2,2,0,0,22,190
+2021,"ACT","Pick-up truck or van occupant",,,2,2,2,2,,
+2021,"NSW","Bus occupant",50,255,2,2,0,0,50,255
+2021,"NSW","Car driver, passenger or unknown position",3669,23489,2,2,0,0,3669,23489
+2021,"NSW","Heavy transport driver, passenger or unknown position",103,690,2,2,0,0,103,690
+2021,"NSW","Motorcyclist",2253,13985,2,2,0,0,2253,13985
+2021,"NSW","Other or unknown",164,1445,2,2,0,0,164,1445
+2021,"NSW","Pedal cyclist",2042,7091,2,2,0,0,2042,7091
+2021,"NSW","Pedestrian",649,7740,2,2,0,0,649,7740
+2021,"NSW","Pick-up truck or van occupant",73,403,2,2,0,0,73,403
+2021,"NT","Bus occupant",5,8,2,2,1,1,,
+2021,"NT","Car driver, passenger or unknown position",362,2518,2,2,0,0,362,2518
+2021,"NT","Heavy transport driver, passenger or unknown position",,,2,2,2,2,,
+2021,"NT","Motorcyclist",157,640,2,2,0,0,157,640
+2021,"NT","Other or unknown",8,124,2,2,1,1,,
+2021,"NT","Pedal cyclist",92,215,2,2,0,0,92,215
+2021,"NT","Pedestrian",58,383,2,2,0,0,58,383
+2021,"NT","Pick-up truck or van occupant",9,17,2,2,1,1,,
+2021,"Qld","Bus occupant",38,105,2,2,0,0,38,105
+2021,"Qld","Car driver, passenger or unknown position",5471,18802,2,2,0,0,5471,18802
+2021,"Qld","Heavy transport driver, passenger or unknown position",144,634,2,2,0,0,144,634
+2021,"Qld","Motorcyclist",2598,12076,2,2,0,0,2598,12076
+2021,"Qld","Other or unknown",152,861,2,2,0,0,152,861
+2021,"Qld","Pedal cyclist",1504,4776,2,2,0,0,1504,4776
+2021,"Qld","Pedestrian",448,3191,2,2,0,0,448,3191
+2021,"Qld","Pick-up truck or van occupant",92,444,2,2,0,0,92,444
+2021,"SA","Bus occupant",14,42,2,2,0,0,14,42
+2021,"SA","Car driver, passenger or unknown position",1231,5579,2,2,0,0,1231,5579
+2021,"SA","Heavy transport driver, passenger or unknown position",26,85,2,2,0,0,26,85
+2021,"SA","Motorcyclist",556,2594,2,2,0,0,556,2594
+2021,"SA","Other or unknown",40,205,2,2,0,0,40,205
+2021,"SA","Pedal cyclist",577,1813,2,2,0,0,577,1813
+2021,"SA","Pedestrian",172,1510,2,2,0,0,172,1510
+2021,"SA","Pick-up truck or van occupant",16,24,2,2,0,0,16,24
+2021,"Tas","Bus occupant",,,1,1,1,1,,
+2021,"Tas","Car driver, passenger or unknown position",399,2749,2,2,0,0,399,2749
+2021,"Tas","Heavy transport driver, passenger or unknown position",,,2,2,2,2,,
+2021,"Tas","Motorcyclist",198,1116,2,2,0,0,198,1116
+2021,"Tas","Other or unknown",8,41,2,2,1,1,,
+2021,"Tas","Pedal cyclist",118,687,2,2,0,0,118,687
+2021,"Tas","Pedestrian",46,202,2,2,0,0,46,202
+2021,"Tas","Pick-up truck or van occupant",13,17,2,2,1,1,,
+2021,"Vic","Bus occupant",37,287,2,2,0,0,37,287
+2021,"Vic","Car driver, passenger or unknown position",5402,24726,2,2,0,0,5402,24726
+2021,"Vic","Heavy transport driver, passenger or unknown position",136,1206,2,2,0,0,136,1206
+2021,"Vic","Motorcyclist",1967,11727,2,2,0,0,1967,11727
+2021,"Vic","Other or unknown",135,938,2,2,0,0,135,938
+2021,"Vic","Pedal cyclist",2695,7881,2,2,0,0,2695,7881
+2021,"Vic","Pedestrian",682,7322,2,2,0,0,682,7322
+2021,"Vic","Pick-up truck or van occupant",76,612,2,2,0,0,76,612
+2021,"WA","Bus occupant",22,53,2,2,0,0,22,53
+2021,"WA","Car driver, passenger or unknown position",1579,9940,2,2,0,0,1579,9940
+2021,"WA","Heavy transport driver, passenger or unknown position",47,163,2,2,0,0,47,163
+2021,"WA","Motorcyclist",882,6581,2,2,0,0,882,6581
+2021,"WA","Other or unknown",71,470,2,2,0,0,71,470
+2021,"WA","Pedal cyclist",704,3024,2,2,0,0,704,3024
+2021,"WA","Pedestrian",220,1803,2,2,0,0,220,1803
+2021,"WA","Pick-up truck or van occupant",43,254,2,2,0,0,43,254

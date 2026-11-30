@@ -1,5 +1,353 @@
-"year","state","counterparty","hospitalisations_excl_died","bed_days"
-2021,"Vic","Car, pick-up truck or van",4984,24317
-2021,"Vic","Fixed or stationary object",1474,10500
-2021,"Vic","Non-collision transport accident",2674,9243
-2021,"Vic","Other",1998,10639
+"year","state","counterparty","hospitalisations_excl_died","bed_days","period_count"
+2011,"ACT","Car, pick-up truck or van",177,1216,2
+2011,"ACT","Fixed or stationary object",75,479,2
+2011,"ACT","Non-collision transport accident",177,486,2
+2011,"ACT","Other",108,395,2
+2011,"NSW","Car, pick-up truck or van",4679,23189,2
+2011,"NSW","Fixed or stationary object",1543,9230,2
+2011,"NSW","Non-collision transport accident",2349,8805,2
+2011,"NSW","Other",2047,9120,2
+2011,"NT","Car, pick-up truck or van",107,823,2
+2011,"NT","Fixed or stationary object",59,417,2
+2011,"NT","Non-collision transport accident",198,1128,2
+2011,"NT","Other",92,642,2
+2011,"Qld","Car, pick-up truck or van",2113,10750,2
+2011,"Qld","Fixed or stationary object",801,5532,2
+2011,"Qld","Non-collision transport accident",1969,6813,2
+2011,"Qld","Other",1439,5438,2
+2011,"SA","Car, pick-up truck or van",961,5418,2
+2011,"SA","Fixed or stationary object",402,2301,2
+2011,"SA","Non-collision transport accident",650,2522,2
+2011,"SA","Other",346,1791,2
+2011,"Tas","Car, pick-up truck or van",172,1293,2
+2011,"Tas","Fixed or stationary object",85,643,2
+2011,"Tas","Non-collision transport accident",138,579,2
+2011,"Tas","Other",98,591,2
+2011,"Vic","Car, pick-up truck or van",4308,16385,2
+2011,"Vic","Fixed or stationary object",1407,5781,2
+2011,"Vic","Non-collision transport accident",1975,5629,2
+2011,"Vic","Other",1636,6129,2
+2011,"WA","Car, pick-up truck or van",1309,7880,2
+2011,"WA","Fixed or stationary object",493,2969,2
+2011,"WA","Non-collision transport accident",1012,4531,2
+2011,"WA","Other",628,3105,2
+2012,"ACT","Car, pick-up truck or van",223,993,2
+2012,"ACT","Fixed or stationary object",77,396,2
+2012,"ACT","Non-collision transport accident",207,518,2
+2012,"ACT","Other",94,359,2
+2012,"NSW","Car, pick-up truck or van",4832,23149,2
+2012,"NSW","Fixed or stationary object",1624,8205,2
+2012,"NSW","Non-collision transport accident",2506,9077,2
+2012,"NSW","Other",2159,9527,2
+2012,"NT","Car, pick-up truck or van",119,932,2
+2012,"NT","Fixed or stationary object",52,375,2
+2012,"NT","Non-collision transport accident",216,1092,2
+2012,"NT","Other",109,556,2
+2012,"Qld","Car, pick-up truck or van",2332,12023,2
+2012,"Qld","Fixed or stationary object",976,5498,2
+2012,"Qld","Non-collision transport accident",2026,7186,2
+2012,"Qld","Other",1479,5707,2
+2012,"SA","Car, pick-up truck or van",911,5449,2
+2012,"SA","Fixed or stationary object",356,2213,2
+2012,"SA","Non-collision transport accident",673,2771,2
+2012,"SA","Other",371,2000,2
+2012,"Tas","Car, pick-up truck or van",168,1206,2
+2012,"Tas","Fixed or stationary object",72,369,2
+2012,"Tas","Non-collision transport accident",193,805,2
+2012,"Tas","Other",103,468,2
+2012,"Vic","Car, pick-up truck or van",3730,13949,2
+2012,"Vic","Fixed or stationary object",1218,5352,2
+2012,"Vic","Non-collision transport accident",1695,5518,2
+2012,"Vic","Other",1455,5426,2
+2012,"WA","Car, pick-up truck or van",1252,6722,2
+2012,"WA","Fixed or stationary object",444,3125,2
+2012,"WA","Non-collision transport accident",1124,5432,2
+2012,"WA","Other",673,2620,2
+2013,"ACT","Car, pick-up truck or van",186,1086,2
+2013,"ACT","Fixed or stationary object",78,401,2
+2013,"ACT","Non-collision transport accident",190,561,2
+2013,"ACT","Other",119,469,2
+2013,"NSW","Car, pick-up truck or van",5048,21011,2
+2013,"NSW","Fixed or stationary object",1630,8363,2
+2013,"NSW","Non-collision transport accident",2690,9359,2
+2013,"NSW","Other",2053,8306,2
+2013,"NT","Car, pick-up truck or van",124,815,2
+2013,"NT","Fixed or stationary object",87,578,2
+2013,"NT","Non-collision transport accident",271,1796,2
+2013,"NT","Other",79,472,2
+2013,"Qld","Car, pick-up truck or van",2733,11130,2
+2013,"Qld","Fixed or stationary object",1012,4069,2
+2013,"Qld","Non-collision transport accident",2414,7769,2
+2013,"Qld","Other",1662,6051,2
+2013,"SA","Car, pick-up truck or van",842,4777,2
+2013,"SA","Fixed or stationary object",350,2194,2
+2013,"SA","Non-collision transport accident",672,2524,2
+2013,"SA","Other",357,2076,2
+2013,"Tas","Car, pick-up truck or van",179,1298,2
+2013,"Tas","Fixed or stationary object",96,458,2
+2013,"Tas","Non-collision transport accident",196,648,2
+2013,"Tas","Other",99,487,2
+2013,"Vic","Car, pick-up truck or van",3438,12939,2
+2013,"Vic","Fixed or stationary object",1177,5555,2
+2013,"Vic","Non-collision transport accident",1751,5286,2
+2013,"Vic","Other",1418,5286,2
+2013,"WA","Car, pick-up truck or van",1241,6819,2
+2013,"WA","Fixed or stationary object",460,3328,2
+2013,"WA","Non-collision transport accident",1048,4447,2
+2013,"WA","Other",726,2632,2
+2014,"ACT","Car, pick-up truck or van",191,701,2
+2014,"ACT","Fixed or stationary object",72,419,2
+2014,"ACT","Non-collision transport accident",185,595,2
+2014,"ACT","Other",94,311,2
+2014,"NSW","Car, pick-up truck or van",5005,20708,2
+2014,"NSW","Fixed or stationary object",1589,8398,2
+2014,"NSW","Non-collision transport accident",2683,9197,2
+2014,"NSW","Other",2036,7737,2
+2014,"NT","Car, pick-up truck or van",145,894,2
+2014,"NT","Fixed or stationary object",80,417,2
+2014,"NT","Non-collision transport accident",272,1290,2
+2014,"NT","Other",78,366,2
+2014,"Qld","Car, pick-up truck or van",2737,11360,2
+2014,"Qld","Fixed or stationary object",1074,4251,2
+2014,"Qld","Non-collision transport accident",2345,7966,2
+2014,"Qld","Other",1569,5439,2
+2014,"SA","Car, pick-up truck or van",914,5131,2
+2014,"SA","Fixed or stationary object",351,1651,2
+2014,"SA","Non-collision transport accident",741,2754,2
+2014,"SA","Other",375,1660,2
+2014,"Tas","Car, pick-up truck or van",203,1098,2
+2014,"Tas","Fixed or stationary object",96,471,2
+2014,"Tas","Non-collision transport accident",217,877,2
+2014,"Tas","Other",130,423,2
+2014,"Vic","Car, pick-up truck or van",3757,12428,2
+2014,"Vic","Fixed or stationary object",1268,5489,2
+2014,"Vic","Non-collision transport accident",1980,6071,2
+2014,"Vic","Other",1518,5037,2
+2014,"WA","Car, pick-up truck or van",1040,5924,2
+2014,"WA","Fixed or stationary object",439,3089,2
+2014,"WA","Non-collision transport accident",1015,4825,2
+2014,"WA","Other",660,2751,2
+2015,"ACT","Car, pick-up truck or van",244,1028,2
+2015,"ACT","Fixed or stationary object",76,675,2
+2015,"ACT","Non-collision transport accident",233,598,2
+2015,"ACT","Other",147,595,2
+2015,"NSW","Car, pick-up truck or van",5005,24157,2
+2015,"NSW","Fixed or stationary object",1669,10776,2
+2015,"NSW","Non-collision transport accident",2657,9928,2
+2015,"NSW","Other",1753,9470,2
+2015,"NT","Car, pick-up truck or van",182,1187,2
+2015,"NT","Fixed or stationary object",83,302,2
+2015,"NT","Non-collision transport accident",339,1654,2
+2015,"NT","Other",87,318,2
+2015,"Qld","Car, pick-up truck or van",3119,12543,2
+2015,"Qld","Fixed or stationary object",1135,6417,2
+2015,"Qld","Non-collision transport accident",2451,8425,2
+2015,"Qld","Other",1601,6885,2
+2015,"SA","Car, pick-up truck or van",917,4467,2
+2015,"SA","Fixed or stationary object",394,2356,2
+2015,"SA","Non-collision transport accident",746,2537,2
+2015,"SA","Other",410,1807,2
+2015,"Tas","Car, pick-up truck or van",199,1138,2
+2015,"Tas","Fixed or stationary object",131,687,2
+2015,"Tas","Non-collision transport accident",220,798,2
+2015,"Tas","Other",127,820,2
+2015,"Vic","Car, pick-up truck or van",4250,23839,2
+2015,"Vic","Fixed or stationary object",1250,9548,2
+2015,"Vic","Non-collision transport accident",1999,7441,2
+2015,"Vic","Other",1699,9244,2
+2015,"WA","Car, pick-up truck or van",1100,6576,2
+2015,"WA","Fixed or stationary object",459,4002,2
+2015,"WA","Non-collision transport accident",973,4811,2
+2015,"WA","Other",651,3056,2
+2016,"ACT","Car, pick-up truck or van",235,1068,2
+2016,"ACT","Fixed or stationary object",78,344,2
+2016,"ACT","Non-collision transport accident",211,519,2
+2016,"ACT","Other",130,741,2
+2016,"NSW","Car, pick-up truck or van",5217,26496,2
+2016,"NSW","Fixed or stationary object",1710,11237,2
+2016,"NSW","Non-collision transport accident",2734,11955,2
+2016,"NSW","Other",1813,10661,2
+2016,"NT","Car, pick-up truck or van",168,1183,2
+2016,"NT","Fixed or stationary object",121,661,2
+2016,"NT","Non-collision transport accident",304,1270,2
+2016,"NT","Other",116,679,2
+2016,"Qld","Car, pick-up truck or van",3380,15217,2
+2016,"Qld","Fixed or stationary object",1302,7802,2
+2016,"Qld","Non-collision transport accident",2376,8968,2
+2016,"Qld","Other",1644,7830,2
+2016,"SA","Car, pick-up truck or van",1064,6019,2
+2016,"SA","Fixed or stationary object",387,2501,2
+2016,"SA","Non-collision transport accident",765,2636,2
+2016,"SA","Other",438,2039,2
+2016,"Tas","Car, pick-up truck or van",197,1416,2
+2016,"Tas","Fixed or stationary object",98,854,2
+2016,"Tas","Non-collision transport accident",227,871,2
+2016,"Tas","Other",135,823,2
+2016,"Vic","Car, pick-up truck or van",4918,34403,2
+2016,"Vic","Fixed or stationary object",1415,12892,2
+2016,"Vic","Non-collision transport accident",2174,8572,2
+2016,"Vic","Other",1853,11911,2
+2016,"WA","Car, pick-up truck or van",1086,9522,2
+2016,"WA","Fixed or stationary object",410,4154,2
+2016,"WA","Non-collision transport accident",892,4988,2
+2016,"WA","Other",643,3238,2
+2017,"ACT","Car, pick-up truck or van",221,1046,2
+2017,"ACT","Fixed or stationary object",74,513,2
+2017,"ACT","Non-collision transport accident",219,640,2
+2017,"ACT","Other",118,410,2
+2017,"NSW","Car, pick-up truck or van",5012,28593,2
+2017,"NSW","Fixed or stationary object",1540,9923,2
+2017,"NSW","Non-collision transport accident",2638,11137,2
+2017,"NSW","Other",1826,9861,2
+2017,"NT","Car, pick-up truck or van",212,1377,2
+2017,"NT","Fixed or stationary object",93,480,2
+2017,"NT","Non-collision transport accident",292,1448,2
+2017,"NT","Other",106,692,2
+2017,"Qld","Car, pick-up truck or van",3674,16381,2
+2017,"Qld","Fixed or stationary object",1224,6740,2
+2017,"Qld","Non-collision transport accident",2546,9476,2
+2017,"Qld","Other",1690,7267,2
+2017,"SA","Car, pick-up truck or van",890,5708,2
+2017,"SA","Fixed or stationary object",372,2521,2
+2017,"SA","Non-collision transport accident",688,2772,2
+2017,"SA","Other",444,2778,2
+2017,"Tas","Car, pick-up truck or van",212,1852,2
+2017,"Tas","Fixed or stationary object",110,680,2
+2017,"Tas","Non-collision transport accident",234,850,2
+2017,"Tas","Other",103,928,2
+2017,"Vic","Car, pick-up truck or van",5279,32540,2
+2017,"Vic","Fixed or stationary object",1509,12274,2
+2017,"Vic","Non-collision transport accident",2266,8797,2
+2017,"Vic","Other",1740,10443,2
+2017,"WA","Car, pick-up truck or van",1091,7813,2
+2017,"WA","Fixed or stationary object",436,4376,2
+2017,"WA","Non-collision transport accident",969,4357,2
+2017,"WA","Other",699,2614,2
+2018,"ACT","Car, pick-up truck or van",283,1522,2
+2018,"ACT","Fixed or stationary object",79,356,2
+2018,"ACT","Non-collision transport accident",213,734,2
+2018,"ACT","Other",137,372,2
+2018,"NSW","Car, pick-up truck or van",4134,26179,2
+2018,"NSW","Fixed or stationary object",1410,10890,2
+2018,"NSW","Non-collision transport accident",2511,11728,2
+2018,"NSW","Other",1739,10727,2
+2018,"NT","Car, pick-up truck or van",240,1489,2
+2018,"NT","Fixed or stationary object",129,544,2
+2018,"NT","Non-collision transport accident",362,2185,2
+2018,"NT","Other",101,1060,2
+2018,"Qld","Car, pick-up truck or van",3749,14446,2
+2018,"Qld","Fixed or stationary object",1271,7336,2
+2018,"Qld","Non-collision transport accident",2707,10510,2
+2018,"Qld","Other",1654,6547,2
+2018,"SA","Car, pick-up truck or van",926,4889,2
+2018,"SA","Fixed or stationary object",384,2422,2
+2018,"SA","Non-collision transport accident",729,2489,2
+2018,"SA","Other",450,2858,2
+2018,"Tas","Car, pick-up truck or van",254,1966,2
+2018,"Tas","Fixed or stationary object",115,722,2
+2018,"Tas","Non-collision transport accident",294,1047,2
+2018,"Tas","Other",118,941,2
+2018,"Vic","Car, pick-up truck or van",5675,28739,2
+2018,"Vic","Fixed or stationary object",1607,13155,2
+2018,"Vic","Non-collision transport accident",2309,9650,2
+2018,"Vic","Other",1862,12300,2
+2018,"WA","Car, pick-up truck or van",1179,6258,2
+2018,"WA","Fixed or stationary object",458,2606,2
+2018,"WA","Non-collision transport accident",958,3605,2
+2018,"WA","Other",679,2611,2
+2019,"ACT","Car, pick-up truck or van",243,1076,2
+2019,"ACT","Fixed or stationary object",82,622,2
+2019,"ACT","Non-collision transport accident",213,719,2
+2019,"ACT","Other",127,387,2
+2019,"NSW","Car, pick-up truck or van",4303,27854,2
+2019,"NSW","Fixed or stationary object",1374,12965,2
+2019,"NSW","Non-collision transport accident",2501,10182,2
+2019,"NSW","Other",1764,11997,2
+2019,"NT","Car, pick-up truck or van",155,1027,2
+2019,"NT","Fixed or stationary object",114,451,2
+2019,"NT","Non-collision transport accident",277,1587,2
+2019,"NT","Other",110,744,2
+2019,"Qld","Car, pick-up truck or van",3885,16829,2
+2019,"Qld","Fixed or stationary object",1322,6316,2
+2019,"Qld","Non-collision transport accident",2611,9355,2
+2019,"Qld","Other",1697,7689,2
+2019,"SA","Car, pick-up truck or van",924,4234,2
+2019,"SA","Fixed or stationary object",354,2045,2
+2019,"SA","Non-collision transport accident",688,2259,2
+2019,"SA","Other",491,2265,2
+2019,"Tas","Car, pick-up truck or van",223,1546,2
+2019,"Tas","Fixed or stationary object",115,540,2
+2019,"Tas","Non-collision transport accident",213,832,2
+2019,"Tas","Other",157,1162,2
+2019,"Vic","Car, pick-up truck or van",5630,29373,2
+2019,"Vic","Fixed or stationary object",1524,12254,2
+2019,"Vic","Non-collision transport accident",2214,8096,2
+2019,"Vic","Other",2024,11286,2
+2019,"WA","Car, pick-up truck or van",1270,7101,2
+2019,"WA","Fixed or stationary object",512,3260,2
+2019,"WA","Non-collision transport accident",1068,3959,2
+2019,"WA","Other",684,3502,2
+2020,"ACT","Car, pick-up truck or van",184,868,2
+2020,"ACT","Fixed or stationary object",86,544,2
+2020,"ACT","Non-collision transport accident",217,677,2
+2020,"ACT","Other",142,448,2
+2020,"NSW","Car, pick-up truck or van",3730,25346,2
+2020,"NSW","Fixed or stationary object",1405,11456,2
+2020,"NSW","Non-collision transport accident",2545,10373,2
+2020,"NSW","Other",1594,11196,2
+2020,"NT","Car, pick-up truck or van",206,1271,2
+2020,"NT","Fixed or stationary object",128,549,2
+2020,"NT","Non-collision transport accident",338,1224,2
+2020,"NT","Other",115,423,2
+2020,"Qld","Car, pick-up truck or van",3742,13535,2
+2020,"Qld","Fixed or stationary object",1516,7462,2
+2020,"Qld","Non-collision transport accident",2896,9394,2
+2020,"Qld","Other",1647,7459,2
+2020,"SA","Car, pick-up truck or van",916,4900,2
+2020,"SA","Fixed or stationary object",381,2691,2
+2020,"SA","Non-collision transport accident",783,2914,2
+2020,"SA","Other",423,1675,2
+2020,"Tas","Car, pick-up truck or van",233,1020,2
+2020,"Tas","Fixed or stationary object",110,688,2
+2020,"Tas","Non-collision transport accident",290,916,2
+2020,"Tas","Other",145,858,2
+2020,"Vic","Car, pick-up truck or van",4190,21267,2
+2020,"Vic","Fixed or stationary object",1348,10460,2
+2020,"Vic","Non-collision transport accident",2477,8259,2
+2020,"Vic","Other",1869,7951,2
+2020,"WA","Car, pick-up truck or van",1163,7496,2
+2020,"WA","Fixed or stationary object",585,3125,2
+2020,"WA","Non-collision transport accident",1171,5042,2
+2020,"WA","Other",717,3125,2
+2021,"ACT","Car, pick-up truck or van",232,949,2
+2021,"ACT","Fixed or stationary object",82,435,2
+2021,"ACT","Non-collision transport accident",248,931,2
+2021,"ACT","Other",178,424,2
+2021,"NSW","Car, pick-up truck or van",3454,23580,2
+2021,"NSW","Fixed or stationary object",1314,10274,2
+2021,"NSW","Non-collision transport accident",2563,10504,2
+2021,"NSW","Other",1672,10740,2
+2021,"NT","Car, pick-up truck or van",205,724,2
+2021,"NT","Fixed or stationary object",84,300,2
+2021,"NT","Non-collision transport accident",315,2426,2
+2021,"NT","Other",106,623,2
+2021,"Qld","Car, pick-up truck or van",4396,16735,2
+2021,"Qld","Fixed or stationary object",1510,6842,2
+2021,"Qld","Non-collision transport accident",2831,9912,2
+2021,"Qld","Other",1710,7400,2
+2021,"SA","Car, pick-up truck or van",1093,4977,2
+2021,"SA","Fixed or stationary object",418,2245,2
+2021,"SA","Non-collision transport accident",670,2473,2
+2021,"SA","Other",451,2157,2
+2021,"Tas","Car, pick-up truck or van",294,2498,2
+2021,"Tas","Fixed or stationary object",134,843,2
+2021,"Tas","Non-collision transport accident",241,838,2
+2021,"Tas","Other",136,681,2
+2021,"Vic","Car, pick-up truck or van",4984,24317,2
+2021,"Vic","Fixed or stationary object",1474,10500,2
+2021,"Vic","Non-collision transport accident",2674,9243,2
+2021,"Vic","Other",1998,10639,2
+2021,"WA","Car, pick-up truck or van",1314,9276,2
+2021,"WA","Fixed or stationary object",517,4258,2
+2021,"WA","Non-collision transport accident",1054,4976,2
+2021,"WA","Other",683,3778,2

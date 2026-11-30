@@ -3,7 +3,7 @@
    ========================================================= */
 const handleV04Interactions = (data, geoData) => {
 
-    let selectedState = "VIC";
+    let selectedState = null;
     let selectedMetric = "hospitalisations_excl_died";
 
     // Get available years from CSV
@@ -43,6 +43,17 @@ const handleV04Interactions = (data, geoData) => {
     const selectState = state => {
 
         selectedState = state;
+
+        window.v04Selection = {
+            state: selectedState,
+            year: selectedYear
+        };
+
+        document.dispatchEvent(
+            new CustomEvent("v04:selection", {
+            detail: window.v04Selection
+            })
+        );
 
         d3.selectAll("#v04 .v04-selectable")
             .classed("is-selected", function() {
@@ -235,7 +246,7 @@ const handleV04Interactions = (data, geoData) => {
         .on("click.v04-clear", function(event) {
 
             if (!event.target.closest(
-                "#v04 .v04-selectable, #v04_year, #v04_metric_filters"
+                "#v04 .v04-selectable, #v04_year, #v04_metric_filters, #v05"
             )) {
                 selectState(null);
             }

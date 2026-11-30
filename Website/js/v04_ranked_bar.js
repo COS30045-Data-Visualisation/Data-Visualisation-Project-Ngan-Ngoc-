@@ -22,10 +22,16 @@ const drawV04Ranking = (rows, metric, maxValue, colorScale) => {
     const innerWidth = width - margin.left - margin.right;
     const innerHeight = height - margin.top - margin.bottom;
 
-    // Sort states from highest to lowest
+    // Keep a fixed state order
+    const stateOrder = [
+        "NSW", "VIC", "QLD", "WA",
+        "SA", "TAS", "ACT", "NT"
+    ];
+
     const rankedData = rows.slice()
         .sort((a, b) =>
-            (b.value ?? -1) - (a.value ?? -1)
+            stateOrder.indexOf(a.state) -
+            stateOrder.indexOf(b.state)
         );
 
     const xScale = d3.scaleLinear()
@@ -77,13 +83,17 @@ const drawV04Ranking = (rows, metric, maxValue, colorScale) => {
         .join("rect")
         .attr("class", "v04-rank-bar")
         .attr("height", yScale.bandwidth())
-        .attr("width", d => xScale(d.value ?? 0))
         .attr("rx", 4)
+        .interrupt()
+        .transition()
+        .duration(280)
+        .ease(d3.easeCubicOut)
+        .attr("width", d => xScale(d.value ?? 0))
         .attr("fill", d => d.value === null
             ? missingColorV04
             : colorScale(d.value)
         );
-
+        
     // State labels
     groups.selectAll(".v04-state-label")
         .data(d => [d])
@@ -100,13 +110,17 @@ const drawV04Ranking = (rows, metric, maxValue, colorScale) => {
         .data(d => [d])
         .join("text")
         .attr("class", "v04-value-label value-label")
-        .attr("x", d => xScale(d.value ?? 0) + 6)
         .attr("y", yScale.bandwidth() / 2)
         .attr("dy", "0.35em")
         .text(d => d.value === null
             ? "No data"
             : formatV04(d.value)
-        );
+        )
+        .interrupt()
+        .transition()
+        .duration(280)
+        .ease(d3.easeCubicOut)
+        .attr("x", d => xScale(d.value ?? 0) + 6);
 
     // Horizontal axis
     chart.selectAll(".v04-x-axis")

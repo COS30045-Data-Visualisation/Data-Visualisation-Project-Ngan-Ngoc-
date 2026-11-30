@@ -692,6 +692,7 @@
     border-radius: 8px;
     font-size: 14px;
     color: var(--ink);
+    background-color: #ffffff;
 }
 
 /* Responsive layout */
@@ -714,12 +715,11 @@
 }
 
 /* V04 - Year slider */
-
 #v04 .v04-year-control {
     padding: 24px;
     border: 1px solid #d6e1ec;
     border-radius: 18px;
-    background: #f3f6f9;
+    background: #ffffff;
     margin-bottom: 24px;
 }
 

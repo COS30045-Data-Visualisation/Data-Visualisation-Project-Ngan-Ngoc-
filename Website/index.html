@@ -198,7 +198,6 @@
             </div>
         </div>
 
-
             <!-- V02: Paired Horizontal Bars -->
             <article id="v02">
 
@@ -234,6 +233,13 @@
                 to announce updated chart information without interruption. -->
                 <div id="v02_detail" aria-live="polite"></div>
 
+                <!-- Key Finding -->
+                <div class="key-finding">
+                    <p class="key-finding-label">Key Finding · 2011–2021</p>
+
+                    <p class="key-finding-text">Pedestrians accounted for 6.9% of recorded hospitalisations, but 13.0% of total hospital bed days.</p>
+                    <p class="key-finding-note">The same road-user group can account for different shares of hospitalisations and hospital care burden.</p>
+                </div>
             </article>
 
             <!-- V03: Aligned Bar Charts -->
@@ -285,6 +291,16 @@
 
                 <!-- Interactive detail -->
                 <div id="v03_detail" aria-live="polite"></div>
+
+                <!-- Key Finding -->
+                <div class="key-finding">
+                    <p class="key-finding-label">Key Finding · 2018–2021</p>
+                    <p class="key-finding-text">People aged 40–64 accounted for the most recorded
+                        hospitalisations (51,511), while those aged 75+ had the highest bed-day ratio 
+                        (10.83 days per recorded hospitalisation).</p>
+
+                    <p class="key-finding-note">More recorded hospitalisations do not necessarily mean a higher bed-day ratio.</p>
+                </div>
 
                 <p class="methodological-note">
                     <strong>Methodological note:</strong>
@@ -397,21 +413,88 @@
 
         <!-- Methodological note -->
         <p class="methodological-note">
-            <strong>Methodological note:</strong>
-            Counts are not population-adjusted injury rates.
-            Higher recorded totals do not necessarily indicate
-            higher individual injury risk. Changes in hospital
-            admission criteria in Victoria (2012) and New South
-            Wales (2017) limit comparisons across years.
+            <strong>Methodological note:</strong> Counts are not population-adjusted injury rates.
+            Higher recorded totals do not necessarily indicate higher individual injury risk. Changes in hospital
+            admission criteria in <strong>Victoria (2012)</strong> and <strong>New South Wales (2017)</strong> limit comparisons across years.
         </p>
 
         <p class="v04-guide">
             Map boundaries:
-            <a href="https://geo.abs.gov.au/arcgis/rest/services/ASGS2021/STE/FeatureServer/1">
+            <a href="https://geo.abs.gov.au/arcgis/rest/services/ASGS2021/STE/FeatureServer/">
                 Australian Bureau of Statistics, ASGS 2021
             </a>.
         </p>
     </article>
+
+    <!-- V05 - STATE BREAKDOWNS -->
+    <div id="v05" role="region" aria-labelledby="v05_title">
+    <h3 id="v05_title">Explore the Selected State</h3>
+    <p id="v05_context" aria-live="polite">Select a state or territory above to explore its breakdown.</p>
+
+    <!-- Category filters -->
+    <div id="v05_filters"
+         role="group"
+         aria-label="Select breakdown category">
+
+        <button type="button"
+                data-breakdown="road_user"
+                class="active"
+                aria-pressed="true">
+            Road User
+        </button>
+
+        <button type="button"
+                data-breakdown="sex"
+                aria-pressed="false">
+            Sex
+        </button>
+
+        <button type="button"
+                data-breakdown="age_group"
+                aria-pressed="false">
+            Age Group
+        </button>
+
+        <button type="button"
+                data-breakdown="counterparty"
+                aria-pressed="false">
+            Counterparty
+        </button>
+    </div>
+
+    <article class="v05-card" aria-labelledby="v05_chart_title">
+
+        <h4 id="v05_chart_title">Hospitalisations and Bed Days by Road User</h4>
+        <p id="v05_chart_context">Road User · Victoria · 2021</p>
+
+        <div class="aligned-charts">
+            <div class="chart-panel">
+                <h5>Recorded Hospitalisations</h5>
+
+                <div id="v05_count_chart"
+                     class="responsive-svg-container">
+                </div>
+            </div>
+
+            <div class="chart-panel">
+                <h5>Hospital Bed Days</h5>
+
+                <div id="v05_bed_days_chart"
+                     class="responsive-svg-container">
+                </div>
+            </div>
+        </div>
+
+        <p id="v05_note" aria-live="polite"></p>
+
+        <p class="v05-guide">
+            Each panel uses its own numerical scale.
+            Compare categories within a panel, not bar
+            lengths between measures.
+            Missing data are not treated as zero.
+        </p>
+        </article>
+    </div>
 </section>
 
         <!-- CHAPTER 04 -->
@@ -475,6 +558,19 @@
                 <!-- Chart -->
                 <div id="v07_chart"
                      class="responsive-svg-container"></div>
+
+                <!-- Key Finding -->
+                <div class="key-finding">
+                    <p class="key-finding-label">Key Finding</p>
+
+                    <p class="key-finding-text">Regional or Remote: 65.7% of classified First Nations
+                        hospitalisations, compared with 30.8% among non-Indigenous Australians.
+                    </p>
+
+                    <p class="key-finding-note">This comparison describes patients' usual place of
+                        residence, not crash location or individual risk of road injury.
+                    </p>
+                </div>
                 
                 <p class="methodological-note">
                     <strong>Note:</strong>
@@ -501,12 +597,14 @@
     <script src="js/v03_aligned_bar.js"></script>
     <script src="js/v04_choropleth_map.js"></script>
     <script src="js/v04_ranked_bar.js"></script>
+    <script src="js/v05_aligned_bar.js"></script>
     <script src="js/v06_indexed_line.js"></script>
     <script src="js/v07_stacked_bar.js"></script>
     <script src="js/interactions_v01.js"></script>
     <script src="js/interactions_v02.js"></script>
     <script src="js/interactions_v03.js"></script>
     <script src="js/interactions_v04.js"></script>
+    <script src="js/interactions_v05.js"></script>
     <script src="js/interactions_v06.js"></script>
     <script src="js/interactions_v07.js"></script>
     <script src="js/load_data.js"></script>

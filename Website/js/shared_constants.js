@@ -13,7 +13,7 @@ const nonIndigenousTextColor = "#3c678f";
 
 // Remoteness categories - V07
 const majorCitiesColor = "#336d9e";
-const regionalColor = "#3b827b";
+const regionalColor = "#0A1C31";
 const remoteColor = "#b17b2e";
 
 // General chart colours
@@ -223,3 +223,84 @@ const colorScaleV07 = d3.scaleOrdinal()
         regionalColor,
         remoteColor
     ]);
+
+/* =========================================================
+   V05 - ALIGNED HORIZONTAL BAR CHARTS
+   ========================================================= */
+// Chart dimensions
+const marginV05 = {
+    top: 8,
+    right: 68,
+    bottom: 44,
+    left: 8
+};
+
+const rowHeightV05 = 55;
+
+// Separate numerical scales
+const xScaleCountV05 = d3.scaleLinear();
+const xScaleBedDaysV05 = d3.scaleLinear();
+
+// Shared categorical scale
+const yScaleV05 = d3.scaleBand();
+
+// Breakdown categories and their display order
+const breakdownsV05 = {
+    road_user: {
+        file: "V05_road_user.csv",
+        label: "Road User",
+        order: [
+            "Car driver, passenger or unknown position",
+            "Motorcyclist",
+            "Pedal cyclist",
+            "Pedestrian",
+            "Heavy transport driver, passenger or unknown position",
+            "Pick-up truck or van occupant",
+            "Bus occupant",
+            "Other or unknown"
+        ]
+    },
+
+    sex: {
+        file: "V05_sex.csv",
+        label: "Sex",
+        order: [
+            "Male",
+            "Female"
+        ]
+    },
+
+    age_group: {
+        file: "V05_age_group.csv",
+        label: "Age Group",
+        order: [
+            "0-7",
+            "8-16",
+            "17-25",
+            "26-39",
+            "40-64",
+            "65-74",
+            "75+"
+        ]
+    },
+
+    counterparty: {
+        file: "V05_counterparty.csv",
+        label: "Counterparty",
+        order: [
+            "Car, pick-up truck or van",
+            "Fixed or stationary object",
+            "Non-collision transport accident",
+            "Other"
+        ]
+    }
+};
+
+// Short labels for long road-user categories
+const shortLabelsV05 = {
+    "Car driver, passenger or unknown position":
+        "Car occupants",
+
+    "Heavy transport driver, passenger or unknown position":
+        "Heavy transport occupants"
+};

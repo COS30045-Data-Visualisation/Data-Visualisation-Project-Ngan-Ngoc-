@@ -212,3 +212,70 @@ d3.csv("data/V07_remoteness_categories.csv", d => ({
 .catch(error => {
     console.error("Error loading V07 CSV:", error);
 });
+
+/* =========================================================
+   V05 - STATE BREAKDOWN DATA
+   ========================================================= */
+// Convert valid values into numbers
+const parseV05Value = value => {
+
+    if (value == null || value.trim() === "") {
+        return null;
+    }
+
+    const number = Number(value);
+
+    return Number.isFinite(number) && number >= 0
+        ? number
+        : null;
+};
+
+// Load a breakdown CSV
+const loadV05Data = category => {
+
+    return d3.csv(
+        "data/" + breakdownsV05[category].file,
+        d => ({
+            year: +d.year,
+            state: d.state.trim().toUpperCase(),
+            category: d[category].trim(),
+
+            hospitalisations_excl_died:
+                parseV05Value(d.hospitalisations_excl_died),
+
+            bed_days:
+                parseV05Value(d.bed_days)
+        })
+    );
+};
+
+// Store all V05 datasets
+let dataV05 = {};
+
+Promise.all([
+    loadV05Data("road_user"),
+    loadV05Data("sex"),
+    loadV05Data("age_group"),
+    loadV05Data("counterparty")
+])
+.then(([roadUser, sex, ageGroup, counterparty]) => {
+
+    dataV05 = {
+        road_user: roadUser,
+        sex: sex,
+        age_group: ageGroup,
+        counterparty: counterparty
+    };
+
+    console.log("V05 - Road User:", roadUser.length);
+    console.log("V05 - Sex:", sex.length);
+    console.log("V05 - Age Group:", ageGroup.length);
+    console.log("V05 - Counterparty:", counterparty.length);
+
+    console.table(dataV05.road_user);
+    handleV05Interactions();
+
+})
+.catch(error => {
+    console.error("Error loading V05 CSV files:", error);
+});

@@ -334,6 +334,38 @@
     stroke-width: 3px;
 }
 
+/* Key Finding */
+.key-finding {
+    background-color: var(--subtle);
+    border-radius: 14px;
+    padding: 24px;
+    margin: 24px 0;
+}
+
+.key-finding .key-finding-label {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    margin: 0 0 14px;
+}
+
+.key-finding .key-finding-text {
+    color: var(--navy);
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.5;
+    margin: 0 0 8px;
+}
+
+.key-finding .key-finding-note {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+    margin: 0;
+}
+
 /* =========================================================
    V01 - NATIONAL OVERVIEW
    ========================================================= */
@@ -692,7 +724,6 @@
     border-radius: 8px;
     font-size: 14px;
     color: var(--ink);
-    background-color: #ffffff;
 }
 
 /* Responsive layout */
@@ -835,4 +866,96 @@ button[data-metric="bed_days"].active {
     stroke-linecap: round;
     vector-effect: non-scaling-stroke;
     pointer-events: none;
+}
+
+/* =========================================================
+   V05 - ALIGNED HORIZONTAL BAR CHARTS
+   ========================================================= */
+#v05 {
+    margin-top: 24px;
+}
+
+#v05_context,
+#v05_chart_context {
+    color: var(--muted);
+    line-height: 1.6;
+}
+
+/* Category filter buttons */
+#v05_filters {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+    margin: 20px 0;
+}
+
+#v05_filters button {
+    min-height: 44px;
+    padding: 12px;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    background-color: var(--subtle);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+#v05_filters button.active {
+    background-color: var(--navy);
+    border-color: var(--navy);
+    color: #ffffff;
+}
+
+#v05_filters button:focus-visible {
+    outline: 3px solid #353178;
+    outline-offset: 3px;
+}
+
+/* V05 chart card */
+#v05 .v05-card {
+    padding: 24px;
+    background-color: #ffffff;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+}
+
+#v05 .chart-panel {
+    min-width: 0;
+}
+
+#v05 .chart-panel h5 {
+    font-size: 16px;
+    margin: 0;
+}
+
+#v05 .responsive-svg-container {
+    margin: 16px 0 0;
+}
+
+#v05_note {
+    margin-top: 16px;
+    font-size: 14px;
+    color: var(--muted);
+}
+
+#v05_note:empty {
+    display: none;
+}
+
+/* V05 responsive layout */
+@media (max-width: 790px) {
+    #v05 .aligned-charts {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    #v05_filters {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #v05 .v05-card {
+        padding: 14px;
+    }
 }

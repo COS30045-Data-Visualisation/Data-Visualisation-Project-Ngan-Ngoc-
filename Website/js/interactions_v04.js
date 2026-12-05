@@ -40,14 +40,9 @@ const handleV04Interactions = (data, geoData) => {
         );
 
     // Update selected state
-    const selectState = state => {
+    const selectState = state => { selectedState = state;
 
-        selectedState = state;
-
-        window.v04Selection = {
-            state: selectedState,
-            year: selectedYear
-        };
+        window.v04Selection = {state: selectedState, year: selectedYear};
 
         document.dispatchEvent(
             new CustomEvent("v04:selection", {
@@ -63,56 +58,34 @@ const handleV04Interactions = (data, geoData) => {
                 return this.dataset.state === selectedState;
             });
 
-    // Draw selected state outline above other regions
-    const mapSvg = d3.select("#v04_map svg");
-        mapSvg.selectAll(".v04-selection-outline").remove();
+        // Draw selected state outline above other regions
+        const mapSvg = d3.select("#v04_map svg");
+            mapSvg.selectAll(".v04-selection-outline").remove();
 
-    const selectedPath = mapSvg.select(
-        ".v04-region.is-selected path.v04-map-shape"
-    );
-
-    if (selectedState !== null &&
-        selectedState !== "ACT" &&
-        !selectedPath.empty()) {
-
-        mapSvg.insert("path", '.v04-region[data-state="ACT"]')
-            .attr("class", "v04-selection-outline")
-            .attr("d", selectedPath.attr("d"))
-            .attr("aria-hidden", "true");
-    }
-
-        // Reset detail when no state is selected
-        if (selectedState === null) {
-            d3.select("#v04_detail")
-                .text("Select a bar or a state on the map to explore its data.");
-            return;
-        }
-
-        const row = data.find(d =>
-            d.year === selectedYear &&
-            d.state === selectedState
+        const selectedPath = mapSvg.select(
+            ".v04-region.is-selected path.v04-map-shape"
         );
 
-        const name = stateNamesV04[selectedState];
+        if (selectedState !== null && selectedState !== "ACT" &&!selectedPath.empty()) {
 
-        if (row) {
-
-            d3.select("#v04_detail")
-                .text(
-                    name + " (" + selectedYear + ")" +
-                    " — Hospitalisations: " +
-                    (row.hospitalisations_excl_died === null
-                        ? "No data"
-                        : formatV04(row.hospitalisations_excl_died)) +
-                    " | Bed days: " +
-                    (row.bed_days === null
-                        ? "No data"
-                        : formatV04(row.bed_days))
-                );
-        } else {
-            d3.select("#v04_detail")
-                .text(name + " — No data available for this year.");
+            mapSvg.insert("path", '.v04-region[data-state="ACT"]')
+                .attr("class", "v04-selection-outline")
+                .attr("d", selectedPath.attr("d"))
+                .attr("aria-hidden", "true");
         }
+
+        // Update breakdown navigation
+        const detail = d3.select("#v04_detail");
+
+        detail.text("");
+        if (selectedState === null) {detail.text("Select a state or territory to view its breakdown.");
+            return;}
+
+        const name = stateNamesV04[selectedState];
+        detail.append("a")
+            .attr("href", "#v05")
+            .attr("class", "v04-breakdown-link")
+            .text("View breakdown for " + name + " ↓");
     };
 
     // Update both visualisations
@@ -120,23 +93,13 @@ const handleV04Interactions = (data, geoData) => {
 
         const metric = metricsV04[selectedMetric];
 
-        const filteredData = data.filter(d =>
-            d.year === selectedYear
-        );
+        const filteredData = data.filter(d => d.year === selectedYear);
 
         // Keep all eight jurisdictions
         const rows = Object.keys(stateNamesV04)
             .map(state => {
-
-                const row = filteredData.find(d =>
-                    d.state === state
-                );
-
-                return {
-                    state: state,
-                    value: row ? row[selectedMetric] : null
-                };
-
+                const row = filteredData.find(d => d.state === state);
+                return {state: state, value: row ? row[selectedMetric] : null};
             });
 
         // Fixed maximum across available years
@@ -256,7 +219,7 @@ const handleV04Interactions = (data, geoData) => {
         .on("click.v04-clear", function(event) {
 
             if (!event.target.closest(
-                "#v04 .v04-selectable, #v04_year, #v04_metric_filters, #v05"
+                "#v04 .v04-selectable, #v04_year, #v04_metric_filters, #v04_detail, #v05"
             )) {
                 selectState(null);
             }

@@ -25,13 +25,7 @@ const gridColor = "#dce5ed";
    V01 - TWO ALIGNED LINE CHARTS
    ========================================================= */
 // Chart dimensions
-const marginV01 = {
-    top: 36,
-    right: 16,
-    bottom: 43,
-    left: 48
-};
-
+const marginV01 = {top: 36, right: 16, bottom: 43, left: 48};
 const widthV01 = 1000;
 const heightV01 = 270;
 
@@ -46,13 +40,7 @@ const yScaleBedsV01 = d3.scaleLinear();
    2. V02 - PAIRED HORIZONTAL BARS
    ========================================================= */
 // Chart dimensions
-const marginV02 = {
-    top: 30,
-    right: 70,
-    bottom: 50,
-    left: 140
-};
-
+const marginV02 = {top: 30, right: 70, bottom: 50, left: 140};
 const widthV02 = 1000;
 const heightV02 = 400;
 
@@ -70,13 +58,7 @@ const roadUserGroups = ["Car occupants","Motorcyclists","Pedal cyclists","Pedest
    3. V03 - ALIGNED BAR CHARTS
    ========================================================= */
 // Chart dimensions
-const marginV03 = {
-    top: 20,
-    right: 65,
-    bottom: 50,
-    left: 65
-};
-
+const marginV03 = {top: 20, right: 65, bottom: 50, left: 65};
 const widthV03 = 480;
 const heightV03 = 400;
 
@@ -136,13 +118,7 @@ const formatV04 = d3.format(",");
    V05 - ALIGNED HORIZONTAL BAR CHARTS
    ========================================================= */
 // Chart dimensions
-const marginV05 = {
-    top: 8,
-    right: 68,
-    bottom: 44,
-    left: 8
-};
-
+const marginV05 = {top: 8, right: 68, bottom: 44, left: 8};
 const rowHeightV05 = 55;
 
 // Separate numerical scales
@@ -189,17 +165,11 @@ const shortLabelsV05 = {
         "Heavy transport occupants"
 };
 
-
 /* =========================================================
    4. V06 - INDEXED LINE CHART
    ========================================================= */
 // Chart dimensions
-const marginV06 = {
-    top: 30,
-    right: 70,
-    bottom: 50,
-    left: 55
-};
+const marginV06 = {top: 30, right: 70, bottom: 50, left: 55};
 
 const widthV06 = 1000;
 const heightV06 = 400;
@@ -211,7 +181,6 @@ const yScaleV06 = d3.scaleLinear();
 // Index reference
 const baselineYear = 2011;
 const baselineIndex = 100;
-
 
 /* =========================================================
    5. V07 - 100% STACKED HORIZONTAL BARS

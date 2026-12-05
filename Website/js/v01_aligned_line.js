@@ -8,20 +8,15 @@ const drawV01Panel = (containerId, data, isHospitalisations) => {
 
     const chartWidth = Math.min(
         widthV01,
-        container.node().clientWidth
-    );
+        container.node().clientWidth);
 
     if (chartWidth < 180) {
         return;
     }
 
     const chartHeight = heightV01;
-
-    const innerWidth =
-        chartWidth - marginV01.left - marginV01.right;
-
-    const innerHeight =
-        chartHeight - marginV01.top - marginV01.bottom;
+    const innerWidth = chartWidth - marginV01.left - marginV01.right;
+    const innerHeight = chartHeight - marginV01.top - marginV01.bottom;
 
     // 2. Select the measure and chart properties
     const key = isHospitalisations
@@ -115,13 +110,8 @@ const drawV01Panel = (containerId, data, isHospitalisations) => {
 
     // 9. Add comparability annotations
     const changes = isHospitalisations
-        ? [
-            { year: 2012, label: "2012 · VIC" },
-            { year: 2017, label: "2017 · NSW" }
-        ]
-        : [
-            { year: 2015, label: "2015 · method change" }
-        ];
+        ? [{ year: 2012, label: "2012 · VIC" }, { year: 2017, label: "2017 · NSW" }]
+        : [{ year: 2015, label: "2015 · method change" }];
 
     changes.forEach(d => {
         innerChart.append("line")
@@ -181,13 +171,78 @@ const drawV01Panel = (containerId, data, isHospitalisations) => {
         .attr("stroke", backgroundColor)
         .attr("stroke-width", 1.5);
 
-    // 14. Add a simple native tooltip
-    points.append("title")
-        .text(d =>
-            d.year + ": " +
-            d3.format(",d")(d[key]) +
-            (isHospitalisations ? " hospitalisations" : " bed days")
-        );
+    // 14. Create a tooltip
+    const tooltip = innerChart.append("g")
+        .attr("class", "v01-tooltip")
+        .attr("aria-hidden", "true")
+        .style("pointer-events", "none")
+        .style("opacity", 0);
+
+    tooltip.append("rect")
+        .attr("rx", 5)
+        .attr("fill", "#1c3046")
+        .attr("fill-opacity", 0.95);
+
+    tooltip.append("text")
+        .attr("fill", "white")
+        .style("font-size", "12px");
+
+    // Show tooltip
+    const showTooltip = (event, d) => {
+        const lines = [`${d.year}`, `${isHospitalisations ? "Hospitalisations" : "Bed days"}: ${d3.format(",d")(d[key])}`];
+
+        tooltip.select("text")
+            .selectAll("tspan")
+            .data(lines)
+            .join("tspan")
+            .attr("x", 10)
+            .attr("y", (line, i) => 18 + i * 17)
+            .style("font-weight", (line, i) => i === 0 ? 700 : 400)
+            .text(line => line);
+
+        const textBox = tooltip.select("text").node().getBBox();
+        const tooltipWidth = Math.ceil(textBox.width) + 20;
+        const tooltipHeight = 46;
+
+        tooltip.select("rect")
+            .attr("width", tooltipWidth)
+            .attr("height", tooltipHeight);
+
+        // Get the position of the selected point
+        const pointX = +event.currentTarget.getAttribute("cx");
+        const pointY = +event.currentTarget.getAttribute("cy");
+
+        let x = pointX - tooltipWidth / 2;
+        let y = pointY - tooltipHeight - 12;
+
+        // Prevent horizontal overflow
+        x = Math.max(-marginV01.left + 4, Math.min(x, innerWidth + marginV01.right - tooltipWidth - 4))
+        // Display below the point if necessary
+        if (y < 0) {y = pointY + 12;}
+
+        tooltip
+            .attr("transform", `translate(${x}, ${y})`)
+            .style("opacity", 1)
+            .raise();
+    };
+
+    // Hide tooltip
+    const hideTooltip = () => {tooltip.style("opacity", 0);};
+
+    // Mouse, keyboard and touch interactions
+    points
+        .attr("tabindex", 0)
+        .attr("aria-label", d => `${d.year}: ${d3.format(",d")(d[key])} ${
+            isHospitalisations ? "hospitalisations" : "bed days"}`)
+
+        .style("cursor", "pointer")
+        .on("mouseenter", showTooltip)
+        .on("mouseleave", hideTooltip)
+        .on("focus", showTooltip)
+        .on("blur", hideTooltip)
+        .on("click", showTooltip)
+        .on("keydown", event => {
+            if (event.key === "Escape") {hideTooltip();}});
 };
 
 

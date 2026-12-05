@@ -419,3 +419,38 @@ main > section + section {
     }
 }
 
+/* U05 - Website usage guide.
+   AI-assisted CSS refinement. */
+
+#how-to-explore {
+    background: var(--white);
+    padding: 24px 28px;
+    margin: 32px 0;
+    border-radius: 0 14px 14px 0;
+}
+
+#how-to-explore h2 {
+    font-size: 24px;
+    margin: 0 0 16px;
+}
+
+#how-to-explore p {
+    font-size: 15px;
+    line-height: 1.65;
+    margin-bottom: 12px;
+}
+
+#how-to-explore p:last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 640px) {
+    #how-to-explore {
+        padding: 18px 16px;
+        margin: 24px 0;
+    }
+
+    #how-to-explore h2 {
+        font-size: 20px;
+    }
+}

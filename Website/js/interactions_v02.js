@@ -1,3 +1,11 @@
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we filter road-user data by the selected period?
+ * - How can we highlight the corresponding bars for a selected
+ *   road-user category?
+ * - How can we support mouse, keyboard and touch interactions?
+ */
+
 /* =========================================================
    V02 - YEAR DROPDOWN FILTER
    ========================================================= */

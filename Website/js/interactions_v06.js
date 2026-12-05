@@ -1,3 +1,11 @@
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we create a custom SVG tooltip for the indexed line chart?
+ * - How can we display both indexed values and hospitalisation counts?
+ * - How can we prevent tooltips from extending outside the chart?
+ * - How can we support mouse, keyboard and touch interactions?
+ */
+
 // Create an initially hidden tooltip for V06
 const createV06Tooltip = (innerChart) => {
 

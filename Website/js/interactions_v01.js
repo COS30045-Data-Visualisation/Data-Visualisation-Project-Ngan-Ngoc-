@@ -1,3 +1,10 @@
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we connect a year slider to both national line charts?
+ * - How can we update annual figures and highlight the selected
+ *   year without changing the overall totals?
+ */
+
 /* =========================================================
    V01 - SHARED YEAR SELECTION
    ========================================================= */

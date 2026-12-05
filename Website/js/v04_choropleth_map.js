@@ -1,6 +1,12 @@
-/* =========================================================
-   V04 - CHOROPLETH MAP
-   ========================================================= */
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we render Australian state and territory boundaries
+ *   using GeoJSON and D3 geographic projections?
+ * - How can we match geographic features with state-level CSV data?
+ * - How can we apply quantitative colour encoding to the map?
+ * - How can we improve ACT visibility and selected-state outlines?
+ */
+
 // Prepare geographic boundaries for D3
 const prepareV04Map = geoData => {
 

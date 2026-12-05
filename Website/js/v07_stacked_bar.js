@@ -1,6 +1,14 @@
-/* =========================================================
-   V07 - 100% STACKED HORIZONTAL BAR CHART
-   ========================================================= */
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we create a 100% stacked horizontal bar chart
+ *   using D3's stack generator?
+ * - How can we maintain consistent segment ordering and
+ *   improve colour accessibility?
+ * - How can we display percentage labels within the segments?
+ * - How can we position the 2.1% label above its narrow segment
+ *   without affecting the keyboard focus outline?
+ */
+
 const drawV07 = (data) => {
 
     // 1. Define the population groups and their display names

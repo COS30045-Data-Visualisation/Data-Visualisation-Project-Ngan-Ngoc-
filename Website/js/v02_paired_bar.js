@@ -1,3 +1,12 @@
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we create paired horizontal bars to compare
+ *   hospitalisation and bed-day shares across road-user categories?
+ * - How can we maintain consistent category ordering and add
+ *   readable percentage labels?
+ * - How can we update the bars smoothly when the period changes?
+ */
+
 const drawV02 = (data, period = "All years") => {
 
     // 1. Filter data for the selected period

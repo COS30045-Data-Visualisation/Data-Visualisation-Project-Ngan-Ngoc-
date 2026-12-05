@@ -1,3 +1,12 @@
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we display tooltips containing the population group,
+ *   remoteness category, percentage and hospitalisation count?
+ * - How can we support mouse, keyboard and touch interactions
+ *   for individual stacked bar segments?
+ * - How can we improve segment highlighting and keyboard focus?
+ */
+
 /* =========================================================
    V07 - INTERACTIVE TOOLTIPS
    ========================================================= */

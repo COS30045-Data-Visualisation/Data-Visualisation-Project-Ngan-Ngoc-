@@ -1,3 +1,14 @@
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we maintain consistent chart, legend, filter
+ *   and tooltip styling across visualisations?
+ * - How can we improve selection outlines and keyboard focus?
+ * - How can we emphasise numerical values within the Key Findings
+ *   using background colours, font sizes and font weights?
+ * - How can we style a breakdown navigation button with
+ *   a consistent size regardless of the selected state name?
+ */
+
 /* =========================================================
    1. RESPONSIVE CHART CONTAINERS
    ========================================================= */

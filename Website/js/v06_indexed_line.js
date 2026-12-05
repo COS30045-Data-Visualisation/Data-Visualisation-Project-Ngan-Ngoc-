@@ -1,6 +1,14 @@
-/* =========================================================
-   V06 - INDEXED LINE CHART
-   ========================================================= */
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we visualise indexed hospitalisation trends for
+ *   two population groups using 2011 as the baseline?
+ * - How can we distinguish the two lines using colours,
+ *   line styles and point shapes?
+ * - How can we add baseline references, comparability
+ *   annotations and final index labels?
+ * - How can we make the chart responsive on smaller screens?
+ */
+
 const drawV06 = (data) => {
 
     // 1. Sort data chronologically

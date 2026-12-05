@@ -1,3 +1,10 @@
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we create period filter buttons for the age-group charts?
+ * - How can we update both chart panels when a period is selected?
+ * - How can we synchronise category highlighting across both panels?
+ */
+
 /* =========================================================
    V03 - PERIOD FILTER BUTTONS
    ========================================================= */

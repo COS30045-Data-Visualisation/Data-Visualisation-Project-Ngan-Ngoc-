@@ -1,3 +1,15 @@
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we synchronise year and metric selections between
+ *   the choropleth map and the state bar chart?
+ * - How can we remove the default Victoria selection and maintain
+ *   the selected state across chart updates?
+ * - How can we replace the continuous colour scale with fixed
+ *   colour thresholds to improve visual differentiation?
+ * - How can we provide a link to the selected state's breakdown
+ *   without automatically scrolling the page?
+ */
+
 /* =========================================================
    V04 - INTERACTIONS
    ========================================================= */

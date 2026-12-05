@@ -1,5 +1,5 @@
 /* =========================================================
-   1. SHARED COLOURS
+   SHARED COLOURS
    ========================================================= */
 // Hospitalisation and bed-day measures
 const hospitalisationColor = "#336d9e";
@@ -42,7 +42,6 @@ const xScaleV01 = d3.scaleLinear();
 const yScaleCountV01 = d3.scaleLinear();
 const yScaleBedsV01 = d3.scaleLinear();
 
-
 /* =========================================================
    2. V02 - PAIRED HORIZONTAL BARS
    ========================================================= */
@@ -62,22 +61,10 @@ const xScaleV02 = d3.scaleLinear();
 const yScaleV02 = d3.scaleBand();
 
 // Period options for the year dropdown
-const periodsV02 = [
-    "All years",
-    "2011", "2012", "2013", "2014",
-    "2015", "2016", "2017", "2018",
-    "2019", "2020", "2021"
-];
+const periodsV02 = ["All years","2011", "2012", "2013", "2014","2015", "2016", "2017", "2018","2019", "2020", "2021"];
 
 // Road-user category order
-const roadUserGroups = [
-    "Car occupants",
-    "Motorcyclists",
-    "Pedal cyclists",
-    "Pedestrians",
-    "Other users"
-];
-
+const roadUserGroups = ["Car occupants","Motorcyclists","Pedal cyclists","Pedestrians","Other users"];
 
 /* =========================================================
    3. V03 - ALIGNED BAR CHARTS
@@ -99,15 +86,7 @@ const xScaleRatioV03 = d3.scaleLinear();
 const yScaleV03 = d3.scaleBand();
 
 // Age-group order
-const ageGroups = [
-    "0-7",
-    "8-16",
-    "17-25",
-    "26-39",
-    "40-64",
-    "65-74",
-    "75+"
-];
+const ageGroups = ["0-7","8-16","17-25","26-39","40-64","65-74","75+"];
 
 // Period filter buttons
 const filtersV03 = [
@@ -122,42 +101,29 @@ const filtersV03 = [
    V04 - CHOROPLETH MAP AND RANKED BAR CHART
    ========================================================= */
 // Match ABS state codes with CSV state abbreviations
-const stateCodesV04 = {
-    "1": "NSW",
-    "2": "VIC",
-    "3": "QLD",
-    "4": "SA",
-    "5": "WA",
-    "6": "TAS",
-    "7": "NT",
-    "8": "ACT"
-};
+const stateCodesV04 = {"1": "NSW","2": "VIC","3": "QLD","4": "SA","5": "WA","6": "TAS","7": "NT","8": "ACT"};
 
 // Full state and territory names
-const stateNamesV04 = {
-    NSW: "New South Wales",
-    VIC: "Victoria",
-    QLD: "Queensland",
-    SA: "South Australia",
-    WA: "Western Australia",
-    TAS: "Tasmania",
-    NT: "Northern Territory",
-    ACT: "Australian Capital Territory"
-};
+const stateNamesV04 = {NSW: "New South Wales",VIC: "Victoria",QLD: "Queensland",SA: "South Australia",
+                       WA: "Western Australia", TAS: "Tasmania",NT: "Northern Territory",ACT: "Australian Capital Territory"};
 
 // Selected metrics and their colour schemes
 const metricsV04 = {
-    hospitalisations_excl_died: {
-        label: "Hospitalisations",
-        lightColor: "#e5eff7",
-        darkColor: hospitalisationColor
-    },
+    hospitalisations_excl_died: {label: "Hospitalisations", thresholds: [2000, 5000, 8000, 10000, 11000], 
+        colors: ["#E3EDF5",
+                 "#B3CCE2",
+                 "#7EABD0",
+                 "#336D9E",
+                 "#214D78",
+                 "#0A1C31"]},
 
-    bed_days: {
-        label: "Bed days",
-        lightColor: "#fcf0dc",
-        darkColor: bedDayColor
-    }
+    bed_days: {label: "Bed days", thresholds: [10000, 20000, 30000, 45000, 60000], 
+        colors: ["#FBF0DC",
+                 "#F0D3A3",
+                 "#DDB576",
+                 "#B17B2E",
+                 "#865419",
+                 "#53300A"]}
 };
 
 // Colour for missing data
@@ -165,6 +131,63 @@ const missingColorV04 = "#d5d9dd";
 
 // Number formatting
 const formatV04 = d3.format(",");
+
+/* =========================================================
+   V05 - ALIGNED HORIZONTAL BAR CHARTS
+   ========================================================= */
+// Chart dimensions
+const marginV05 = {
+    top: 8,
+    right: 68,
+    bottom: 44,
+    left: 8
+};
+
+const rowHeightV05 = 55;
+
+// Separate numerical scales
+const xScaleCountV05 = d3.scaleLinear();
+const xScaleBedDaysV05 = d3.scaleLinear();
+
+// Shared categorical scale
+const yScaleV05 = d3.scaleBand();
+
+// Breakdown categories and their display order
+const breakdownsV05 = {
+    road_user: {
+        file: "V05_road_user.csv",
+        label: "Road User",
+        order: ["Car driver, passenger or unknown position","Motorcyclist","Pedal cyclist","Pedestrian",
+            "Heavy transport driver, passenger or unknown position","Pick-up truck or van occupant","Bus occupant","Other or unknown"]
+    },
+
+    sex: {
+        file: "V05_sex.csv",
+        label: "Sex",
+        order: ["Male","Female"]
+    },
+
+    age_group: {
+        file: "V05_age_group.csv",
+        label: "Age Group",
+        order: ["0-7","8-16","17-25","26-39","40-64","65-74","75+"]
+    },
+
+    counterparty: {
+        file: "V05_counterparty.csv",
+        label: "Counterparty",
+        order: ["Car, pick-up truck or van","Fixed or stationary object","Non-collision transport accident","Other"]
+    }
+};
+
+// Short labels for long road-user categories
+const shortLabelsV05 = {
+    "Car driver, passenger or unknown position":
+        "Car occupants",
+
+    "Heavy transport driver, passenger or unknown position":
+        "Heavy transport occupants"
+};
 
 
 /* =========================================================
@@ -209,11 +232,7 @@ const xScaleV07 = d3.scaleLinear();
 const yScaleV07 = d3.scaleBand();
 
 // Remoteness categories in the CSV file
-const remotenessKeys = [
-    "major_cities",
-    "regional",
-    "remote"
-];
+const remotenessKeys = ["major_cities","regional","remote"];
 
 // Map remoteness categories to their colours
 const colorScaleV07 = d3.scaleOrdinal()
@@ -224,83 +243,3 @@ const colorScaleV07 = d3.scaleOrdinal()
         remoteColor
     ]);
 
-/* =========================================================
-   V05 - ALIGNED HORIZONTAL BAR CHARTS
-   ========================================================= */
-// Chart dimensions
-const marginV05 = {
-    top: 8,
-    right: 68,
-    bottom: 44,
-    left: 8
-};
-
-const rowHeightV05 = 55;
-
-// Separate numerical scales
-const xScaleCountV05 = d3.scaleLinear();
-const xScaleBedDaysV05 = d3.scaleLinear();
-
-// Shared categorical scale
-const yScaleV05 = d3.scaleBand();
-
-// Breakdown categories and their display order
-const breakdownsV05 = {
-    road_user: {
-        file: "V05_road_user.csv",
-        label: "Road User",
-        order: [
-            "Car driver, passenger or unknown position",
-            "Motorcyclist",
-            "Pedal cyclist",
-            "Pedestrian",
-            "Heavy transport driver, passenger or unknown position",
-            "Pick-up truck or van occupant",
-            "Bus occupant",
-            "Other or unknown"
-        ]
-    },
-
-    sex: {
-        file: "V05_sex.csv",
-        label: "Sex",
-        order: [
-            "Male",
-            "Female"
-        ]
-    },
-
-    age_group: {
-        file: "V05_age_group.csv",
-        label: "Age Group",
-        order: [
-            "0-7",
-            "8-16",
-            "17-25",
-            "26-39",
-            "40-64",
-            "65-74",
-            "75+"
-        ]
-    },
-
-    counterparty: {
-        file: "V05_counterparty.csv",
-        label: "Counterparty",
-        order: [
-            "Car, pick-up truck or van",
-            "Fixed or stationary object",
-            "Non-collision transport accident",
-            "Other"
-        ]
-    }
-};
-
-// Short labels for long road-user categories
-const shortLabelsV05 = {
-    "Car driver, passenger or unknown position":
-        "Car occupants",
-
-    "Heavy transport driver, passenger or unknown position":
-        "Heavy transport occupants"
-};

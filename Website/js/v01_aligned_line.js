@@ -1,6 +1,13 @@
-/* =========================================================
-   V01 - TWO ALIGNED LINE CHARTS
-   ========================================================= */
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we create two aligned line charts with a shared
+ *   time scale and separate numerical scales?
+ * - How can we display methodological changes using annotations?
+ * - How can we highlight the selected year in both charts?
+ * - How can we add custom tooltips so users can access exact
+ *   annual values directly within each chart?
+ */
+
 const drawV01Panel = (containerId, data, isHospitalisations) => {
 
     // 1. Set responsive chart dimensions

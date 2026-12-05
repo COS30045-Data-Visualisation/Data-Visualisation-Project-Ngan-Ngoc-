@@ -1,3 +1,12 @@
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we organise shared colours, chart dimensions,
+ *   scales and category orders?
+ * - How can we maintain consistent visual encodings across charts?
+ * - How can we define fixed colour thresholds for V04 and
+ *   improve colour differentiation in V07?
+ */
+
 /* =========================================================
    SHARED COLOURS
    ========================================================= */

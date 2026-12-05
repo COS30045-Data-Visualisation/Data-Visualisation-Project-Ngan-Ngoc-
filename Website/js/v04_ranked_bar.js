@@ -1,6 +1,13 @@
-/* =========================================================
-   V04 - RANKED HORIZONTAL BAR CHART
-   ========================================================= */
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we create horizontal bars using the same colour
+ *   scale as the choropleth map?
+ * - How can we maintain a fixed jurisdiction order when the
+ *   selected year or metric changes?
+ * - How can we update bars using smooth D3 transitions?
+ * - How can we display exact numerical values beside the bars?
+ */
+
 const drawV04Ranking = (rows, metric, maxValue, colorScale) => {
 
     const container = d3.select("#v04_ranking");

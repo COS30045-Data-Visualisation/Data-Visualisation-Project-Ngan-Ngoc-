@@ -1,3 +1,12 @@
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we connect the V05 breakdown charts to the state
+ *   and year selected in V04?
+ * - How can we preserve the selected state when switching
+ *   between breakdown categories?
+ * - How can we resolve issues with empty charts during tab changes?
+ */
+
 /* =========================================================
    V05 - INTERACTIONS
    ========================================================= */

@@ -1,6 +1,13 @@
-/* =========================================================
-   V03 - DRAW AN INDIVIDUAL BAR CHART PANEL
-   ========================================================= */
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we create two aligned horizontal bar charts
+ *   with a shared categorical scale and separate numerical scales?
+ * - How can we display hospitalisation counts and bed-day ratios
+ *   using appropriate value labels?
+ * - How can we update bar widths and labels when the selected
+ *   period changes?
+ */
+
 const drawV03Panel = (containerId, data, isCount) => {
 
     // 1. Set responsive chart dimensions

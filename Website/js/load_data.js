@@ -1,3 +1,10 @@
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we troubleshoot incorrect file paths and loading errors?
+ * - How can we initialise and redraw charts while preserving
+ *   the selected filters?
+ */
+
 /* =========================================================
    V01 - NATIONAL HOSPITALISATION DATA
    ========================================================= */

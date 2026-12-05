@@ -1,6 +1,14 @@
-/* =========================================================
-   V05 - ALIGNED HORIZONTAL BAR CHARTS
-   ========================================================= */
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we create aligned bar charts for hospitalisations
+ *   and hospital bed days using separate numerical scales?
+ * - How can we display breakdown data for the selected state,
+ *   year and category?
+ * - How can we distinguish missing observations from recorded zeros?
+ * - How can we use D3 data joins and transitions to update
+ *   the charts smoothly?
+ */
+
 const drawV05Panel = (containerId, rows, allRows, metric) => {
 
     // 1. Select the chart container

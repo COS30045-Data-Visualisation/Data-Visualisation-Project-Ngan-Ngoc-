@@ -1,3 +1,12 @@
+/*
+ * AI Prompt Summary (ChatGPT):
+ * - How can we organise the website into four narrative chapters
+ *   with consistent layouts and navigation?
+ * - How can we adapt the website layout for different screen sizes?
+ * - How can we reduce unnecessary whitespace and heading sizes
+ *   to provide more space for visualisations?
+ */
+
 /* GLOBAL NAVIGATION */
 html {
     scroll-behavior: smooth;

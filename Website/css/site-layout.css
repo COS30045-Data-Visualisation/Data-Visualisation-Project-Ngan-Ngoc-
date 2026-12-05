@@ -184,13 +184,25 @@ select:focus-visible,
 }
 
 
+/* U03 - Increase chart display space following P03 usability feedback.
+   AI-assisted CSS refinement. */
+main {
+    max-width: 1380px;
+}
+
+@media (min-width: 541px) {
+    main {
+        padding-inline: 16px;
+    }
+}
+
 /* CHAPTER HEADINGS */
 .chapter-heading {
     display: grid;
-    grid-template-columns: 110px minmax(0, 1fr);
+    grid-template-columns: 88px minmax(0, 1fr);
     align-items: start;
-    gap: 24px;
-    margin-bottom: 36px;
+    gap: 18px;
+    margin-bottom: 24px;
 }
 
 .chapter-index {
@@ -199,9 +211,9 @@ select:focus-visible,
     gap: 6px;
     white-space: nowrap;
     color: var(--blue);
-    font-size: 44px;
+    font-size: 36px;
     font-weight: 800;
-    line-height: 1.2;
+    line-height: 1.15;
 }
 
 .chapter-index span {
@@ -219,8 +231,9 @@ select:focus-visible,
 }
 
 .chapter-heading h2 {
-    margin: 0 0 12px;
-    letter-spacing: -0.035em;
+    font-size: clamp(24px, 2.4vw, 34px);
+    margin: 0 0 10px;
+    letter-spacing: -0.03em;
 }
 
 .chapter-description {

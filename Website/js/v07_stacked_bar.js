@@ -131,6 +131,19 @@ const drawV07 = (data) => {
             .style("fill", d => d.category === "remote" ? "#111820" : "#ffffff")
             .style("pointer-events", "none")
             .text(d => d.percentage.toFixed(1) + "%");
+
+        // Add percentage label above the narrow Remote segment
+        innerChart.append("g")
+            .selectAll("text")
+            .data(segmentData.filter(d => d.group === "Non-Indigenous" && d.category === "remote"))
+            .join("text")
+            .attr("class", "value-label")
+            .attr("x", d => xScaleV07(d.end))
+            .attr("y", d => yScaleV07(d.group) - (isMobile ? 22 : 8))
+            .attr("text-anchor", "end")
+            .style("fill", "#79501C")
+            .style("pointer-events", "none")
+            .text(d => d.percentage.toFixed(1) + "%");
     });
 
     // 8. Add population group labels

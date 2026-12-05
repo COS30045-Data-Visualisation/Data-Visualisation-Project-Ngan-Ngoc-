@@ -148,14 +148,10 @@ const handleV04Interactions = (data, geoData) => {
             .nice(5)
             .domain()[1];
 
-        // Shared colour scale
-        const colorScale = d3.scaleLinear()
-            .domain([0, maxValue])
-            .range([
-                metric.lightColor,
-                metric.darkColor
-            ])
-            .clamp(true);
+        // Classified sequential colour scale
+        const colorScale = d3.scaleThreshold()
+            .domain(metric.thresholds)
+            .range(metric.colors);
 
         drawV04Map(geoData, rows, colorScale);
 
@@ -174,20 +170,34 @@ const handleV04Interactions = (data, geoData) => {
         d3.select("#v04_legend_title")
             .text(metric.label + " (count)");
 
-        d3.select("#v04_colour_scale")
-            .style("background",
-                `linear-gradient(to right,
-                ${metric.lightColor},
-                ${metric.darkColor})`
-            );
+        const legendData = metric.colors.map(color => {
+            const [min, max] = colorScale.invertExtent(color);
+            return {
+                color: color,
+                label: max === undefined
+                    ? formatV04(min) + "+"
+                    : formatV04(min ?? 0) + "–" + formatV04(max - 1)
+            };
+        });
 
-        d3.select("#v04_legend_min").text("0");
+        const legendItems = d3.select("#v04_colour_scale")
+            .selectAll(".v04-legend-item")
+            .data(legendData)
+            .join("div")
+            .attr("class", "v04-legend-item");
 
-        d3.select("#v04_legend_mid")
-            .text(formatV04(maxValue / 2));
+        legendItems.selectAll(".v04-legend-swatch")
+            .data(d => [d])
+            .join("span")
+            .attr("class", "v04-legend-swatch")
+            .style("background-color", d => d.color);
 
-        d3.select("#v04_legend_max")
-            .text(formatV04(maxValue));
+        legendItems.selectAll(".v04-legend-text")
+            .data(d => [d])
+            .join("span")
+            .attr("class", "v04-legend-text")
+            .text(d => d.label);
+
 
         // Enable linked selection
         d3.selectAll("#v04 .v04-selectable")
